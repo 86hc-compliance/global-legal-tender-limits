@@ -83,4 +83,4 @@ Every rule carries an auditable `verification_tier` (`primary_statute_verbatim`:
 
 ## Licence & Citation
 
-Dual-licensed: **CC-BY-4.0** for data, schemas, compiled artifacts, and docs (`LICENSE-DATA`); **MIT** for scripts, examples, tests, and CI (`LICENSE-CODE`). Published independently by **86HC Research (HC BUSINESS LIMITED)** (Hong Kong SAR, China; Wikidata: `Q141959265`). See `CITATION.cff` for full citation metadata.
+Dual-licensed: **CC-BY-4.0** for data, schemas, compiled artifacts, and docs (`LICENSE-DATA`); **MIT** for scripts, examples, tests, and CI (`LICENSE-CODE`). Permanent Concept DOI: [`10.5281/zenodo.25626666`](https://doi.org/10.5281/zenodo.25626666) (v1.0.0 record: [`10.5281/zenodo.25626667`](https://zenodo.org/records/25626667)). Published independently by **86HC Research (HC BUSINESS LIMITED)** (Hong Kong SAR, China; Wikidata: `Q141959265`). See `CITATION.cff` for full citation metadata.

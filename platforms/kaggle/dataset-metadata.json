@@ -2,7 +2,7 @@
   "title": "Global Legal Tender Limits (ISO 3166 × ISO 4217)",
   "subtitle": "Statutory banknote & coin legal tender caps (259 jurisdictions, 155 currencies) + 100% G20 cash & AML policies",
   "id": "hc2026/global-legal-tender-limits",
-  "description": "Independently compiled, relationally normalized global dataset of statutory legal tender acceptance limits across all 249 ISO 3166-1 countries/territories (+10 subdivisions and monetary unions = 259 jurisdictions) and all 155 active circulating ISO 4217 fiat currencies (1,961 direct rules, 3,435 effective rows, 46 retail cash & AML policies covering 100% of G20 economies incl. 2026 AU & SE mandates; 156/158 primary-statute/treaty files; 1,961/1,961 deep URLs; 1,961/1,961 effective dates; 1,399/1,961 verified Wayback archive snapshots). Dual-licensed: CC-BY-4.0 (data/docs) and MIT (code/scripts).",
+  "description": "Independently compiled, relationally normalized global dataset of statutory legal tender acceptance limits across all 249 ISO 3166-1 countries/territories (+10 subdivisions and monetary unions = 259 jurisdictions) and all 155 active circulating ISO 4217 fiat currencies (1,961 direct rules, 3,435 effective rows, 46 retail cash & AML policies covering 100% of G20 economies incl. 2026 AU & SE mandates; 156/158 primary-statute/treaty files; 1,961/1,961 deep URLs; 1,961/1,961 effective dates; 1,399/1,961 verified Wayback archive snapshots). Zenodo Concept DOI: 10.5281/zenodo.25626666. Dual-licensed: CC-BY-4.0 (data/docs) and MIT (code/scripts).",
   "licenses": [
     {
       "name": "CC-BY-4.0"

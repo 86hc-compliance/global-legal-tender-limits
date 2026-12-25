@@ -28,6 +28,9 @@
   },
   "identifiers": {
     "github_url": "https://github.com/86hc-compliance/global-legal-tender-limits",
+    "zenodo_concept_doi": "10.5281/zenodo.25626666",
+    "zenodo_version_doi": "10.5281/zenodo.25626667",
+    "zenodo_record_url": "https://zenodo.org/records/25626667",
     "planned_portal_url": "https://www.86hc.com/en/open-data"
   },
   "resources": [

@@ -7,6 +7,7 @@
 [![Primary Sources](https://img.shields.io/badge/primary%20statutes-156%2F158%20files-1d6ff2.svg)](dist/coverage_matrix.json)
 [![CI](https://img.shields.io/badge/validation-passing-059669.svg)](.github/workflows/ci.yml)
 [![License: CC-BY-4.0 / MIT](https://img.shields.io/badge/license-CC--BY--4.0%20%7C%20MIT-334155.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626666.svg)](https://doi.org/10.5281/zenodo.25626666)
 
 An open, relationally normalized reference dataset of **statutory legal tender acceptance limits**, **monetary union rule inheritance**, and **retail cash-acceptance & AML cash ceilings** covering **all 249 ISO 3166-1 countries/territories** (+10 subdivisions & monetary unions = **259 jurisdictions**) and **all 155 active circulating ISO 4217 fiat currencies** — including **100% of G20 economies** for retail cash and AML policy limits.
 
@@ -162,6 +163,7 @@ Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong
   year         = {2026},
   version      = {1.0.0},
   publisher    = {GitHub / Zenodo},
+  doi          = {10.5281/zenodo.25626666},
   url          = {https://github.com/86hc-compliance/global-legal-tender-limits},
   license      = {CC-BY-4.0}
 }

@@ -4,7 +4,7 @@
 - **Publisher / Compiling Institution**: HC BUSINESS LIMITED (86HC Research), Hong Kong SAR, China (CR No. `2442486`, BRN `66820292`, TCSP Licence No. `TC006431`, Wikidata [`Q141959265`](https://www.wikidata.org/wiki/Q141959265))
 - **Licence**: CC-BY-4.0 (data, schemas, compiled artifacts, documentation) · MIT (scripts, examples, tests, CI workflows)
 - **Source Repository**: https://github.com/86hc-compliance/global-legal-tender-limits
-- **Zenodo Archival Record**: Linked automatically via GitHub Release `v1.0.0` (DOI minted upon release publication)
+- **Zenodo Concept DOI**: `10.5281/zenodo.25626666` (v1.0.0 Version DOI: `10.5281/zenodo.25626667`, https://zenodo.org/records/25626667)
 - **Personal Data Status**: Zero Personal Data (100% public statutory law and official gazettes; compliant with Hong Kong Personal Data (Privacy) Ordinance, Cap. 486)
 
 ---

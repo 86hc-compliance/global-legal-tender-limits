@@ -7,6 +7,7 @@
 [![一手成文法](https://img.shields.io/badge/%E4%B8%80%E6%89%8B%E6%88%90%E6%96%87%E6%B3%95-156%2F158%20%E6%AA%94%E6%A1%88-1d6ff2.svg)](dist/coverage_matrix.json)
 [![自動校驗](https://img.shields.io/badge/%E8%87%AA%E5%8B%95%E6%A0%A1%E9%A9%97-%E9%80%9A%E9%81%8E-059669.svg)](.github/workflows/ci.yml)
 [![授權條款](https://img.shields.io/badge/%E6%8E%88%E6%AC%8A%E6%A2%9D%E6%AC%BE-CC--BY--4.0%20%7C%20MIT-334155.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626666.svg)](https://doi.org/10.5281/zenodo.25626666)
 
 面向全球支付工程、合規風險管理、學術研究及人工智能代理的**開源關係型貨幣法基礎數據集**：完整涵蓋 **249/249 個 ISO 3166-1 國家／地區**（含子法域及貨幣聯盟共 **259** 個法域）與 **155/155 種現行流通 ISO 4217 法定貨幣**，並將**面額級法定償付上限**、**貨幣聯盟規則繼承**與**零售強制收現／打擊洗錢大額現金上限（涵蓋 100% 二十國集團經濟體）**物理分層。
 
@@ -177,6 +178,7 @@ python examples/check_payment.py --jurisdiction GB-ENG --currency GBP --coin 5:1
   year         = {2026},
   version      = {1.0.0},
   publisher    = {GitHub / Zenodo},
+  doi          = {10.5281/zenodo.25626666},
   url          = {https://github.com/86hc-compliance/global-legal-tender-limits},
   license      = {CC-BY-4.0}
 }
