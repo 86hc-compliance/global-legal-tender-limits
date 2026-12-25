@@ -1,0 +1,66 @@
+{
+  "name": "global-legal-tender-limits",
+  "version": "1.0.0",
+  "category": "Finance",
+  "update_frequency": "Quarterly and upon major statutory amendment",
+  "licence": "CC-BY-4.0 (compatible with DATA.GOV.HK Terms and Conditions of Use)",
+  "pdpo_cap486_zero_pii": true,
+  "encoding": "UTF-8 (no BOM), RFC 4180 single-header CSV, ISO/IEC 10646 / HKSCS compatible documentation",
+  "spatial_coverage": "Hong Kong SAR, China (Cap. 65 & Cap. 454) and 258 additional ISO 3166 jurisdictions",
+  "provider": {
+    "name_en": "HC BUSINESS LIMITED (86HC Research)",
+    "name_zh_hk": "恒誠商務有限公司（86HC Research）",
+    "cr_no": "2442486",
+    "brn": "66820292",
+    "tcsp_licence": "TC006431",
+    "wikidata": "Q141959265",
+    "contact_email": "service@86hc.com"
+  },
+  "title": {
+    "en": "Global Legal Tender Limits & Retail/AML Cash-Acceptance Policies (incl. Hong Kong Cap. 65 & Cap. 454)",
+    "zh_hk": "全球及香港法定貨幣償付上限與零售／打擊洗錢現金政策數據集（含香港第65章及第454章）",
+    "zh_cn": "全球及香港法定货币偿付上限与零售/反洗钱现金政策数据集（含香港第65章及第454章）"
+  },
+  "notes": {
+    "en": "Normalized machine-readable reference dataset covering statutory banknote and coin legal tender acceptance limits across 259 ISO 3166 jurisdictions and 155 active ISO 4217 fiat currencies (1,961 direct rules, 3,435 effective rows, 156/158 primary-statute/treaty files, 100.0% deep official URLs & effective dates), plus 46 retail cash-acceptance and AML cash-ceiling policies (100% G20). Zero personal data (PDPO, Cap. 486 compliant).",
+    "zh_hk": "結構化開放法定參考數據集，涵蓋 259 個 ISO 3166 法域（含香港《法定貨幣紙幣發行條例》（第65章）及《硬幣條例》（第454章））與 155 種現行流通 ISO 4217 法定貨幣之紙幣及硬幣償付上限（1,961 條直接規則、3,435 條有效規則、156/158 一手成文法／條約檔案、100.0% 官方深鏈及生效日期），並附 46 項零售收現及打擊洗錢現金政策（100% G20）。不含任何個人資料（符合香港第486章規定）。",
+    "zh_cn": "结构化开放法定参考数据集，覆盖 259 个 ISO 3166 法域（含香港第65章与第454章）与 155 种现行流通 ISO 4217 法定货币之纸币及硬币偿付上限（1,961 条直接规则、3,435 条有效规则、156/158 一手成文法/条约文件、100.0% 官方深链与生效日期），另附 46 项零售收现及反洗钱现金政策（100% G20）。不含任何个人资料（符合香港第486章）。"
+  },
+  "identifiers": {
+    "github_url": "https://github.com/86hc-compliance/global-legal-tender-limits",
+    "zenodo_doi": null,
+    "planned_portal_url": "https://www.86hc.com/en/open-data"
+  },
+  "resources": [
+    {
+      "name": "legal_tender_full.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-legal-tender-limits/latest/legal_tender_full.csv",
+      "description_en": "Direct statutory denomination-level legal tender acceptance rules (1,961 rows)."
+    },
+    {
+      "name": "legal_tender_effective.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-legal-tender-limits/latest/legal_tender_effective.csv",
+      "description_en": "Direct + monetary-union inherited effective rules (3,435 rows across 257 jurisdictions)."
+    },
+    {
+      "name": "cash_acceptance_policies.csv",
+      "format": "CSV",
+      "planned_url": "https://www.86hc.com/open-data/global-legal-tender-limits/latest/cash_acceptance_policies.csv",
+      "description_en": "Retail mandatory cash-acceptance rules and AML cash-payment ceilings (46 rows, 100% G20)."
+    },
+    {
+      "name": "legal_tender_full.json",
+      "format": "JSON",
+      "planned_url": "https://www.86hc.com/open-data/global-legal-tender-limits/latest/legal_tender_full.json",
+      "description_en": "Merged JSON bundle including v_legal_tender_full and v_legal_tender_effective."
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "format": "TXT",
+      "planned_url": "https://www.86hc.com/open-data/global-legal-tender-limits/latest/SHA256SUMS.txt",
+      "description_en": "SHA-256 integrity manifest for all compiled artifacts."
+    }
+  ]
+}

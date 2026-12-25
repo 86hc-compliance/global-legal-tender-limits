@@ -1,0 +1,43 @@
+name: Jurisdiction Peer Review Attestation
+description: Independently verify a jurisdiction's legal tender rules and request reviewed_by attribution.
+title: "[PEER REVIEW] "
+labels: ["peer-review", "verification-needed"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction Code(s) Reviewed
+      placeholder: e.g. DE, JP, SG, XU-XOF
+    validations:
+      required: true
+  - type: input
+    id: reviewer_name
+    attributes:
+      label: Reviewer Attribution (Name / Affiliation / ORCID / GitHub Handle)
+      placeholder: e.g. Dr. Jane Doe (University of Zurich, ORCID 0000-0000-0000-0000)
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Verification Outcome
+      options:
+        - Confirmed accurate as published
+        - Accurate with minor citation/wording notes
+        - Substantive correction required (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verification Notes & Primary Statutory References Checked
+      description: Confirm denominations, caps, limit_group logic, effective_date, and source URLs checked.
+    validations:
+      required: true
+  - type: checkboxes
+    id: declaration
+    attributes:
+      label: Reviewer Declaration
+      options:
+        - label: I reviewed the cited official statute or central bank text directly and have no undisclosed conflict of interest.
+          required: true

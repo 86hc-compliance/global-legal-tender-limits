@@ -1,0 +1,44 @@
+name: Validate, Build, and Test Legal Tender Dataset
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  validate-build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Validate JSON Schemas, FKs, and anti-inflation provenance gates
+        run: python scripts/validate.py
+
+      - name: Verify committed SHA-256 artifact checksums (pre-rebuild)
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Rebuild SQLite, CSV, JSON, coverage matrix, SHA256SUMS, and datapackage.json
+        run: python scripts/build.py
+
+      - name: Ensure compiled text artifacts match committed sources deterministically
+        # SQLite embeds libsqlite3 SQLITE_VERSION_NUMBER at header offset 96:100,
+        # so cross-OS/Python rebuilds differ in binary bytes; semantic SQLite parity
+        # is verified by the unit test suite below.
+        run: git diff --exit-code -- dist/legal_tender_full.csv dist/legal_tender_effective.csv dist/cash_acceptance_policies.csv dist/coverage_matrix.json dist/legal_tender_full.json
+
+      - name: Re-verify rebuilt SHA-256 artifact checksums
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS.txt
+
+      - name: Run statutory scenario and provenance unit tests
+        run: python -m unittest discover -s tests -v

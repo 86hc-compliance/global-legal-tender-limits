@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-legal-tender-limits/schema/currencies.schema.json",
+  "title": "Currencies",
+  "description": "Master reference table of ISO 4217 currencies.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "code",
+      "numeric_code",
+      "name_en",
+      "name_zh",
+      "symbol",
+      "minor_unit"
+    ],
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}$",
+        "description": "Primary key: ISO 4217 three-letter currency code."
+      },
+      "numeric_code": {
+        "type": "string",
+        "pattern": "^[0-9]{3}$",
+        "description": "ISO 4217 three-digit numeric currency code."
+      },
+      "name_en": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard English currency name."
+      },
+      "name_zh": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard Simplified Chinese currency name."
+      },
+      "symbol": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Common currency symbol."
+      },
+      "minor_unit": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4,
+        "description": "Number of decimal digits used in minor units (e.g. 2 for USD, 0 for JPY)."
+      }
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-legal-tender-limits/schema/cash_acceptance_policies.schema.json",
+  "title": "Retail Cash Acceptance & AML Cash Limit Policies (v5.0)",
+  "description": "Separate policy layer capturing merchant cash-refusal rights, consumer mandatory-acceptance ceilings, and statutory AML/tax ceilings on large cash payments (distinct from denomination legal tender limits).",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "jurisdiction_code",
+      "currency_code",
+      "policy_status",
+      "retail_cash_mandatory",
+      "aml_cash_limit_amount",
+      "aml_cash_limit_currency",
+      "aml_cash_limit_operator",
+      "aml_cash_limit_scope",
+      "effective_date",
+      "legal_basis",
+      "source_url",
+      "last_verified"
+    ],
+    "properties": {
+      "jurisdiction_code": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,3})?$",
+        "description": "Foreign key referencing countries.code."
+      },
+      "currency_code": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}$",
+        "description": "Foreign key referencing currencies.code."
+      },
+      "policy_status": {
+        "type": "string",
+        "enum": [
+          "in_force",
+          "enacted_pending"
+        ],
+        "description": "Whether the policy/ceiling is currently in force ('in_force') or enacted with a future application date ('enacted_pending', e.g., EU AMLR (EU) 2024/1624 Art. 80 applying 2027-07-10)."
+      },
+      "retail_cash_mandatory": {
+        "type": "string",
+        "enum": [
+          "mandatory",
+          "mandatory_with_exemptions",
+          "contractual_opt_out_allowed",
+          "sector_specific"
+        ],
+        "description": "Whether retailers/merchants may lawfully refuse cash by prior notice or contract."
+      },
+      "aml_cash_limit_amount": {
+        "type": ["number", "null"],
+        "exclusiveMinimum": 0,
+        "description": "Statutory threshold amount for AML/tax restrictions on large cash payments, or null if no universal cap."
+      },
+      "aml_cash_limit_currency": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{3}$",
+        "description": "ISO 4217 currency code for aml_cash_limit_amount, or null if none."
+      },
+      "aml_cash_limit_operator": {
+        "type": ["string", "null"],
+        "enum": ["lt", "lte", null],
+        "description": "Boundary operator for permissible cash payments relative to aml_cash_limit_amount: 'lt' means strictly below threshold (threshold itself is prohibited, e.g. DK >= 15,000, NL >= 3,000, NO >= 40,000); 'lte' means up to and including threshold (amounts exceeding threshold are prohibited, e.g. EU AMLR 'up to EUR 10,000', PL > PLN 15,000); null when scope is 'none'."
+      },
+      "aml_cash_limit_scope": {
+        "type": "string",
+        "enum": [
+          "b2c_and_b2b",
+          "b2c_only",
+          "b2b_only",
+          "p2p_and_business",
+          "sector_specific",
+          "none"
+        ],
+        "description": "Scope of transactions covered by the AML/tax cash payment cap."
+      },
+      "effective_date": {
+        "type": ["string", "null"],
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+        "description": "ISO 8601 effective date of the policy or cap."
+      },
+      "legal_basis": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Statutory or regulatory authority governing retail cash acceptance or AML cash cap."
+      },
+      "source_url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Authoritative government, central bank, or EU/statute URL."
+      },
+      "last_verified": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+        "description": "ISO 8601 verification date."
+      },
+      "notes": {
+        "type": ["string", "null"],
+        "description": "Optional note covering exemptions, non-resident rules, reporting thresholds, or sub-national bans on cashless stores."
+      },
+      "archive_url": {
+        "type": ["string", "null"],
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Optional permanent archive snapshot URL (e.g. Wayback Machine or Perma.cc)."
+      },
+      "reviewed_by": {
+        "type": ["string", "null"],
+        "minLength": 1,
+        "description": "Optional peer reviewer attribution (name, affiliation, ORCID, or handle)."
+      },
+      "review_date": {
+        "type": ["string", "null"],
+        "format": "date",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+        "description": "Optional ISO 8601 date of independent peer review."
+      },
+      "retail_cash_mandatory_cap_amount": {
+        "type": ["number", "null"],
+        "exclusiveMinimum": 0,
+        "description": "Maximum transaction amount up to which merchants are statutorily obliged to accept cash (distinct from AML cash bans), e.g. NOK 20,000 under Norway Finansavtaleloven § 2-1."
+      },
+      "retail_cash_mandatory_cap_currency": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{3}$",
+        "description": "ISO 4217 currency code for retail_cash_mandatory_cap_amount, or null if none."
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "aml_cash_limit_scope": {
+              "const": "none"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "aml_cash_limit_amount": {
+              "type": "null"
+            },
+            "aml_cash_limit_currency": {
+              "type": "null"
+            },
+            "aml_cash_limit_operator": {
+              "type": "null"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "aml_cash_limit_scope": {
+              "not": {
+                "const": "none"
+              }
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "aml_cash_limit_amount": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "aml_cash_limit_currency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            "aml_cash_limit_operator": {
+              "type": "string",
+              "enum": ["lt", "lte"]
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "retail_cash_mandatory_cap_amount": {
+              "type": "null"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "retail_cash_mandatory_cap_currency": {
+              "type": "null"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "retail_cash_mandatory_cap_amount": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "retail_cash_mandatory_cap_currency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,847 @@
+[
+  {
+    "jurisdiction_code": "AD",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Monetary Agreement with the European Union adopting the Euro as official currency",
+    "source_url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "AG",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "AI",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "AS",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "AT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "AX",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BE",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BF",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BG",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BJ",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BL",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BQ",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BT",
+    "currency_code": "INR",
+    "source_jurisdiction_code": "IN",
+    "inheritance_basis": "Indian rupee pegged 1:1 to BTN and accepted as legal tender in Bhutan",
+    "source_url": "https://www.rma.org.bt/media/RMA%20Act%202010.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "BV",
+    "currency_code": "NOK",
+    "source_jurisdiction_code": "NO",
+    "inheritance_basis": "Territory under Norwegian sovereignty using NOK",
+    "source_url": "https://www.norges-bank.no/en/topics/notes-and-coins/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CC",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CF",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CG",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CI",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CK",
+    "currency_code": "NZD",
+    "source_jurisdiction_code": "NZ",
+    "inheritance_basis": "Associated state or territory using NZD under NZ monetary framework",
+    "source_url": "https://www.legislation.govt.nz/act/public/2021/0031/latest/LMS287061.html",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CM",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CW",
+    "currency_code": "XCG",
+    "source_jurisdiction_code": "XU-XCG",
+    "inheritance_basis": "Common Monetary System Regulations for Curaçao and Sint Maarten (CBCS)",
+    "source_url": "https://lokaleregelgeving.overheid.nl/CVDR230646",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "jurisdiction_code": "CX",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "CY",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "DE",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "DM",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "EC",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "EE",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "EH",
+    "currency_code": "MAD",
+    "source_jurisdiction_code": "MA",
+    "inheritance_basis": "Circulating Moroccan dirham in Moroccan-administered areas under Law No. 40-17",
+    "source_url": "https://www.bkam.ma/A-propos/Statut-et-missions",
+    "last_verified": "2026-12-24",
+    "notes": "Neutral data note: Western Sahara ISO 3166-1 territory mapped to MAD in SIX Group ISO 4217."
+  },
+  {
+    "jurisdiction_code": "ES",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "FI",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "FM",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "FO",
+    "currency_code": "DKK",
+    "source_jurisdiction_code": "DK",
+    "inheritance_basis": "Autonomous territory within the Kingdom of Denmark using DKK",
+    "source_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "FR",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GA",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GD",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GF",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GL",
+    "currency_code": "DKK",
+    "source_jurisdiction_code": "DK",
+    "inheritance_basis": "Autonomous territory within the Kingdom of Denmark using DKK",
+    "source_url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GP",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GQ",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GR",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GS",
+    "currency_code": "GBP",
+    "source_jurisdiction_code": "GB-ENG",
+    "inheritance_basis": "Pound Sterling (GBP) referenced in practice for this ISO 3166-1 territory",
+    "source_url": "https://www.bankofengland.co.uk/explainers/what-is-legal-tender",
+    "last_verified": "2026-12-24",
+    "notes": "ISO 4217 lists no universal currency for GS; GBP rules referenced."
+  },
+  {
+    "jurisdiction_code": "GU",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "GW",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "HM",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "HR",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "HT",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "Co-circulating USD recognized in SIX Group ISO 4217 alongside HTG",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "IE",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "IO",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "IT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "KI",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "KN",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "LC",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "LS",
+    "currency_code": "ZAR",
+    "source_jurisdiction_code": "ZA",
+    "inheritance_basis": "Common Monetary Area (CMA) member accepting ZAR at 1:1 par alongside local currency",
+    "source_url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/banknotes-and-coin/SA%20Reserve%20Bank%20Act%2090%20of%201989.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "LT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "LU",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "LV",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MC",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Monetary Agreement with the European Union adopting the Euro as official currency",
+    "source_url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "ME",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Unilateral adoption of the Euro; references Council Regulation (EC) No 974/98 denomination rules",
+    "source_url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+    "last_verified": "2026-12-24",
+    "notes": "Not an EU/Eurozone member state; uses EUR unilaterally."
+  },
+  {
+    "jurisdiction_code": "MF",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MH",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "ML",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MP",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MQ",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MS",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "MT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NA",
+    "currency_code": "ZAR",
+    "source_jurisdiction_code": "ZA",
+    "inheritance_basis": "Common Monetary Area (CMA) member accepting ZAR at 1:1 par alongside local currency",
+    "source_url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/banknotes-and-coin/SA%20Reserve%20Bank%20Act%2090%20of%201989.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NC",
+    "currency_code": "XPF",
+    "source_jurisdiction_code": "XU-XPF",
+    "inheritance_basis": "French Code monétaire et financier Art. L721-4 (IEOM)",
+    "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044065493",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "jurisdiction_code": "NE",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NF",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NL",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NR",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "NU",
+    "currency_code": "NZD",
+    "source_jurisdiction_code": "NZ",
+    "inheritance_basis": "Associated state or territory using NZD under NZ monetary framework",
+    "source_url": "https://www.legislation.govt.nz/act/public/2021/0031/latest/LMS287061.html",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PA",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "1904 Monetary Convention: USD banknotes are legal tender in Panama alongside Balboa coins",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PF",
+    "currency_code": "XPF",
+    "source_jurisdiction_code": "XU-XPF",
+    "inheritance_basis": "French Code monétaire et financier Art. L721-4 (IEOM)",
+    "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044065493",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "jurisdiction_code": "PM",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PN",
+    "currency_code": "NZD",
+    "source_jurisdiction_code": "NZ",
+    "inheritance_basis": "Associated state or territory using NZD under NZ monetary framework",
+    "source_url": "https://www.legislation.govt.nz/act/public/2021/0031/latest/LMS287061.html",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PR",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PS",
+    "currency_code": "ILS",
+    "source_jurisdiction_code": "IL",
+    "inheritance_basis": "Paris Protocol economic framework permitting ILS circulation alongside JOD",
+    "source_url": "https://www.boi.org.il/en/bank-of-israel/about-the-bank-of-israel/the-bank-of-israels-functions/issuing-currency-and-regulating-and-guiding-the-cash-system-of-the-economy/",
+    "last_verified": "2026-12-24",
+    "notes": "ISO 4217 lists no universal currency for Palestine."
+  },
+  {
+    "jurisdiction_code": "PS",
+    "currency_code": "JOD",
+    "source_jurisdiction_code": "JO",
+    "inheritance_basis": "Paris Protocol economic framework permitting JOD circulation alongside ILS",
+    "source_url": "https://www.cbj.gov.jo/ebv4.0/root_storage/en/eb_list_page/a6d37e65-4ed7-41d0-8799-60962f082f77_(1).pdf",
+    "last_verified": "2026-12-25",
+    "notes": "ISO 4217 lists no universal currency for Palestine."
+  },
+  {
+    "jurisdiction_code": "PT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "PW",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "RE",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SI",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SJ",
+    "currency_code": "NOK",
+    "source_jurisdiction_code": "NO",
+    "inheritance_basis": "Territory under Norwegian sovereignty using NOK",
+    "source_url": "https://www.norges-bank.no/en/topics/notes-and-coins/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SK",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Eurozone Member State under Council Regulation (EC) No 974/98",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SM",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Monetary Agreement with the European Union adopting the Euro as official currency",
+    "source_url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SN",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SV",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "SX",
+    "currency_code": "XCG",
+    "source_jurisdiction_code": "XU-XCG",
+    "inheritance_basis": "Common Monetary System Regulations for Curaçao and Sint Maarten (CBCS)",
+    "source_url": "https://lokaleregelgeving.overheid.nl/CVDR230646",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "jurisdiction_code": "SZ",
+    "currency_code": "ZAR",
+    "source_jurisdiction_code": "ZA",
+    "inheritance_basis": "Common Monetary Area (CMA) member accepting ZAR at 1:1 par alongside local currency",
+    "source_url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/banknotes-and-coin/SA%20Reserve%20Bank%20Act%2090%20of%201989.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TC",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TD",
+    "currency_code": "XAF",
+    "source_jurisdiction_code": "XU-XAF",
+    "inheritance_basis": "CEMAC Treaty (BEAC Member State)",
+    "source_url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/la-zone-franc",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TF",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TG",
+    "currency_code": "XOF",
+    "source_jurisdiction_code": "XU-XOF",
+    "inheritance_basis": "WAEMU / UEMOA Treaty (BCEAO Member State)",
+    "source_url": "https://www.bceao.int/fr/content/emission-des-signes-monetaires-et-entretien-de-la-circulation-fiduciaire",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TK",
+    "currency_code": "NZD",
+    "source_jurisdiction_code": "NZ",
+    "inheritance_basis": "Associated state or territory using NZD under NZ monetary framework",
+    "source_url": "https://www.legislation.govt.nz/act/public/2021/0031/latest/LMS287061.html",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TL",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "TV",
+    "currency_code": "AUD",
+    "source_jurisdiction_code": "AU",
+    "inheritance_basis": "Australian external territory or sovereign state using AUD as legal tender",
+    "source_url": "https://banknotes.rba.gov.au/legal/legal-tender/",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "UM",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "VA",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "Monetary Agreement with the European Union adopting the Euro as official currency",
+    "source_url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "VC",
+    "currency_code": "XCD",
+    "source_jurisdiction_code": "XU-XCD",
+    "inheritance_basis": "Eastern Caribbean Central Bank (ECCB) Agreement",
+    "source_url": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-27-09-49-12-ECCB-Agreement-Amendment-Order.pdf",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "VG",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "VI",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "US territory, compact state, or official dollarized jurisdiction using USD",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "WF",
+    "currency_code": "XPF",
+    "source_jurisdiction_code": "XU-XPF",
+    "inheritance_basis": "French Code monétaire et financier Art. L721-4 (IEOM)",
+    "source_url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044065493",
+    "last_verified": "2026-12-25"
+  },
+  {
+    "jurisdiction_code": "YT",
+    "currency_code": "EUR",
+    "source_jurisdiction_code": "EU",
+    "inheritance_basis": "EU outermost region or territorial collectivity applying the Euro",
+    "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31998R0974",
+    "last_verified": "2026-12-24"
+  },
+  {
+    "jurisdiction_code": "ZW",
+    "currency_code": "USD",
+    "source_jurisdiction_code": "US",
+    "inheritance_basis": "Zimbabwe statutory multi-currency framework (USD legal tender alongside ZWG)",
+    "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title31/html/USCODE-2023-title31-subtitleIV-chap51-subchapI-sec5103.htm",
+    "last_verified": "2026-12-24"
+  }
+]

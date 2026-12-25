@@ -1,0 +1,60 @@
+name: Backfill Confirmed Wayback Snapshots
+
+on:
+  workflow_dispatch:
+    inputs:
+      gold_only:
+        description: "Only query Gold Tier (primary_statute_verbatim / monetary_treaty) URLs"
+        required: false
+        default: "true"
+        type: string
+      limit:
+        description: "Maximum unique URLs to query in this run"
+        required: false
+        default: "40"
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  archive-snapshots:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Query Wayback Machine CDX & Availability APIs (confirmed HTTP 200 only)
+        run: |
+          GOLD_FLAG=""
+          if [ "${{ inputs.gold_only }}" = "true" ]; then
+            GOLD_FLAG="--gold-only"
+          fi
+          python scripts/archive_urls.py $GOLD_FLAG --limit "${{ inputs.limit }}" --delay 1.5 --write
+
+      - name: Validate and rebuild if snapshots were added
+        run: |
+          if ! git diff --quiet -- data/; then
+            python scripts/validate.py
+            python scripts/build.py
+            python -m unittest discover -s tests -v
+          else
+            echo "No new confirmed snapshots found."
+          fi
+
+      - name: Create Pull Request with confirmed snapshots
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/wayback-archive-snapshots
+          commit-message: "chore: backfill confirmed Wayback Machine HTTP 200 snapshots"
+          title: "chore: backfill confirmed Wayback Machine archive_url snapshots"
+          body: "Automated run of `scripts/archive_urls.py` adding strictly confirmed Wayback Machine HTTP 200 snapshots (`archive_url`)."

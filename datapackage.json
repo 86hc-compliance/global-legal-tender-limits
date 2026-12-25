@@ -1,0 +1,2448 @@
+{
+  "profile": "data-package",
+  "name": "global-legal-tender-limits",
+  "title": "Global Legal Tender Limits",
+  "version": "1.0.0",
+  "homepage": "https://github.com/86hc-compliance/global-legal-tender-limits",
+  "description": "Authoritative, relationally normalized global dataset of statutory legal tender acceptance limits by jurisdiction, currency, and denomination, plus monetary union inheritance and retail cash / AML policies.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/86hc-compliance/global-legal-tender-limits"
+  },
+  "contributors": [
+    {
+      "title": "HC BUSINESS LIMITED (86HC Research)",
+      "role": "publisher",
+      "path": "https://www.wikidata.org/wiki/Q141959265"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (data, schemas, docs)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "name": "MIT",
+      "title": "MIT License (scripts, examples, tests, CI)",
+      "path": "https://opensource.org/licenses/MIT"
+    }
+  ],
+  "keywords": [
+    "legal-tender",
+    "iso-3166",
+    "iso-4217",
+    "central-bank",
+    "currency",
+    "compliance",
+    "aml",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "countries",
+      "title": "Jurisdictions (ISO 3166-1/2 & Monetary Unions)",
+      "description": "All 249 ISO 3166-1 countries/territories plus 10 subdivisions and monetary unions (259 total).",
+      "path": "data/countries.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/countries.schema.json",
+      "rowCount": 259,
+      "bytes": 51261,
+      "hash": "sha256:074ef07d0c83a0688e894eb00e7d59a8652e8b44e3b7793ad3b3c8e5b5ec3f46"
+    },
+    {
+      "name": "currencies",
+      "title": "Active Fiat Currencies (ISO 4217)",
+      "description": "All 155 active circulating ISO 4217 fiat currencies synchronized to SIX Group List One.",
+      "path": "data/currencies.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/currencies.schema.json",
+      "rowCount": 155,
+      "bytes": 26325,
+      "hash": "sha256:f3a4c275a84a3af3444d8c003b175b405c9086f0e50e5581767776db2e200755"
+    },
+    {
+      "name": "country_currencies",
+      "title": "Jurisdiction–Currency Mappings",
+      "description": "Authoritative mapping between jurisdictions and currencies with explicit tender_status.",
+      "path": "data/country_currencies.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/country_currencies.schema.json",
+      "rowCount": 270,
+      "bytes": 41272,
+      "hash": "sha256:06218c132b0cacdeb1195b078ef6535182848189fd09891fb1c93676874b2dc6"
+    },
+    {
+      "name": "rule_inheritance",
+      "title": "Monetary Union & Territory Inheritance Links",
+      "description": "Declarative inheritance links mapping union members and territories to their governing rule source.",
+      "path": "data/rule_inheritance.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/rule_inheritance.schema.json",
+      "rowCount": 105,
+      "bytes": 36895,
+      "hash": "sha256:536c32d6d2b540276d11acba9a518faab88012b801cb882abd66c7afb23e16a4"
+    },
+    {
+      "name": "cash_acceptance_policies",
+      "title": "Retail Cash Acceptance & AML Cash Ceilings",
+      "description": "Separate policy layer covering merchant cash-acceptance rights, mandatory retail caps, and AML cash limits across 100% of G20.",
+      "path": "data/cash_acceptance_policies.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/cash_acceptance_policies.schema.json",
+      "rowCount": 46,
+      "bytes": 44596,
+      "hash": "sha256:5b2a9d691419bbc2a236d62bca9c516ecd89ac078acb488eef3bd55fe4279a4b"
+    },
+    {
+      "name": "legal_tender_full_csv",
+      "title": "Direct Statutory Legal Tender Rules (CSV)",
+      "description": "Compiled direct denomination-level legal tender acceptance rules (UTF-8 without BOM, LF).",
+      "path": "dist/legal_tender_full.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer"
+          },
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_en",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_alpha3",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_numeric_code",
+            "type": "string"
+          },
+          {
+            "name": "parent_country_code",
+            "type": "string"
+          },
+          {
+            "name": "parent_country_name_en",
+            "type": "string"
+          },
+          {
+            "name": "parent_country_name_zh",
+            "type": "string"
+          },
+          {
+            "name": "is_subdivision",
+            "type": "integer"
+          },
+          {
+            "name": "currency_code",
+            "type": "string"
+          },
+          {
+            "name": "currency_numeric_code",
+            "type": "string"
+          },
+          {
+            "name": "currency_name_en",
+            "type": "string"
+          },
+          {
+            "name": "currency_name_zh",
+            "type": "string"
+          },
+          {
+            "name": "currency_symbol",
+            "type": "string"
+          },
+          {
+            "name": "currency_minor_unit",
+            "type": "integer"
+          },
+          {
+            "name": "is_primary_currency",
+            "type": "integer"
+          },
+          {
+            "name": "tender_status",
+            "type": "string"
+          },
+          {
+            "name": "instrument_type",
+            "type": "string"
+          },
+          {
+            "name": "denomination",
+            "type": "number"
+          },
+          {
+            "name": "denomination_label",
+            "type": "string"
+          },
+          {
+            "name": "circulation_status",
+            "type": "string"
+          },
+          {
+            "name": "limit_type",
+            "type": "string"
+          },
+          {
+            "name": "limit_scope",
+            "type": "string"
+          },
+          {
+            "name": "limit_group",
+            "type": "string"
+          },
+          {
+            "name": "limit_value",
+            "type": "number"
+          },
+          {
+            "name": "limit_unit",
+            "type": "string"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string"
+          },
+          {
+            "name": "verification_tier",
+            "type": "string"
+          },
+          {
+            "name": "effective_date",
+            "type": "date"
+          },
+          {
+            "name": "legal_excerpt",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "archive_url",
+            "type": "string"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string"
+          },
+          {
+            "name": "review_date",
+            "type": "date"
+          }
+        ]
+      },
+      "rowCount": 1961,
+      "bytes": 1611946,
+      "hash": "sha256:9e40975b8c6f5408fb52ce6277ff036e3cc9052a10ffe3d5f101f5b46a7b230d"
+    },
+    {
+      "name": "legal_tender_effective_csv",
+      "title": "Effective Legal Tender Rules with Inheritance (CSV)",
+      "description": "Full effective rule matrix expanding direct rules and monetary union inheritance links (UTF-8 without BOM, LF).",
+      "path": "dist/legal_tender_effective.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_en",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh",
+            "type": "string"
+          },
+          {
+            "name": "currency_code",
+            "type": "string"
+          },
+          {
+            "name": "currency_symbol",
+            "type": "string"
+          },
+          {
+            "name": "currency_minor_unit",
+            "type": "integer"
+          },
+          {
+            "name": "is_primary_currency",
+            "type": "integer"
+          },
+          {
+            "name": "tender_status",
+            "type": "string"
+          },
+          {
+            "name": "rule_origin",
+            "type": "string"
+          },
+          {
+            "name": "inherited_from_code",
+            "type": "string"
+          },
+          {
+            "name": "inheritance_basis",
+            "type": "string"
+          },
+          {
+            "name": "inheritance_source_url",
+            "type": "string"
+          },
+          {
+            "name": "instrument_type",
+            "type": "string"
+          },
+          {
+            "name": "denomination",
+            "type": "number"
+          },
+          {
+            "name": "denomination_label",
+            "type": "string"
+          },
+          {
+            "name": "circulation_status",
+            "type": "string"
+          },
+          {
+            "name": "limit_type",
+            "type": "string"
+          },
+          {
+            "name": "limit_scope",
+            "type": "string"
+          },
+          {
+            "name": "limit_group",
+            "type": "string"
+          },
+          {
+            "name": "limit_value",
+            "type": "number"
+          },
+          {
+            "name": "limit_unit",
+            "type": "string"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string"
+          },
+          {
+            "name": "verification_tier",
+            "type": "string"
+          },
+          {
+            "name": "effective_date",
+            "type": "date"
+          },
+          {
+            "name": "legal_excerpt",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "archive_url",
+            "type": "string"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string"
+          },
+          {
+            "name": "review_date",
+            "type": "date"
+          }
+        ]
+      },
+      "rowCount": 3435,
+      "bytes": 2838668,
+      "hash": "sha256:14b04492a7080c3fbe5ee20a52e31908af871f85a6698facd2e4cb639c64d834"
+    },
+    {
+      "name": "cash_acceptance_policies_csv",
+      "title": "Retail Cash Acceptance & AML Cash Ceilings (CSV)",
+      "description": "Compiled retail cash acceptance rights, mandatory ceilings, policy_status, and AML limits with lt/lte operators (UTF-8 without BOM, LF).",
+      "path": "dist/cash_acceptance_policies.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "jurisdiction_code",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_en",
+            "type": "string"
+          },
+          {
+            "name": "jurisdiction_name_zh",
+            "type": "string"
+          },
+          {
+            "name": "currency_code",
+            "type": "string"
+          },
+          {
+            "name": "currency_name_en",
+            "type": "string"
+          },
+          {
+            "name": "currency_symbol",
+            "type": "string"
+          },
+          {
+            "name": "policy_status",
+            "type": "string"
+          },
+          {
+            "name": "retail_cash_mandatory",
+            "type": "string"
+          },
+          {
+            "name": "retail_cash_mandatory_cap_amount",
+            "type": "number"
+          },
+          {
+            "name": "retail_cash_mandatory_cap_currency",
+            "type": "string"
+          },
+          {
+            "name": "aml_cash_limit_amount",
+            "type": "number"
+          },
+          {
+            "name": "aml_cash_limit_currency",
+            "type": "string"
+          },
+          {
+            "name": "aml_cash_limit_operator",
+            "type": "string"
+          },
+          {
+            "name": "aml_cash_limit_scope",
+            "type": "string"
+          },
+          {
+            "name": "effective_date",
+            "type": "date"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified",
+            "type": "date"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "archive_url",
+            "type": "string"
+          },
+          {
+            "name": "reviewed_by",
+            "type": "string"
+          },
+          {
+            "name": "review_date",
+            "type": "date"
+          }
+        ]
+      },
+      "rowCount": 46,
+      "bytes": 24551,
+      "hash": "sha256:81aa7daeb7ca9069f513fe27b57df6034a6b3072b00c4e3219583432bc2004d4"
+    },
+    {
+      "name": "legal_tender_sqlite",
+      "title": "Normalized Relational SQLite Database",
+      "description": "Compiled SQLite database with 6 normalized tables (FKs + CHECKs + indexes) and 4 analytical views.",
+      "path": "dist/legal_tender.sqlite",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3",
+      "bytes": 1966080,
+      "hash": "sha256:076256b457690dfb2f7e647c3c267c6b52e9fa400472cb23177377653a14c2ff"
+    },
+    {
+      "name": "coverage_matrix",
+      "title": "Jurisdiction Coverage & Provenance Matrix (JSON)",
+      "description": "Coverage status, highest effective evidence tier, and provenance metrics for all 259 jurisdictions.",
+      "path": "dist/coverage_matrix.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "rowCount": 259,
+      "bytes": 142221,
+      "hash": "sha256:b9aa82fad30a485b1b77bfff2e9b4103643f55eebef6a396bcebce8e45fe7aaf"
+    },
+    {
+      "name": "legal_tender_full_json",
+      "title": "Complete Merged JSON Bundle",
+      "description": "All 6 source tables plus expanded v_legal_tender_full and v_legal_tender_effective arrays.",
+      "path": "dist/legal_tender_full.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 12015226,
+      "hash": "sha256:c29f4d8365cc65c0cd458f12240563ee776710dfec9942e01eba085bd7472647"
+    },
+    {
+      "name": "sha256sums",
+      "title": "SHA-256 Checksum Manifest",
+      "description": "Cryptographic SHA-256 checksums for all 6 compiled artifacts under dist/.",
+      "path": "dist/SHA256SUMS.txt",
+      "format": "text",
+      "mediatype": "text/plain",
+      "bytes": 538,
+      "hash": "sha256:411b26f57747ed6e456fa1bd3570fe2e44e086079b84aaa17a7a0721b99dd2c2"
+    },
+    {
+      "name": "rules_ae",
+      "title": "Statutory Rules — AE",
+      "description": "Denomination-level statutory legal tender rules for AE.",
+      "path": "data/rules/ae.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 13361,
+      "hash": "sha256:47f493cfd9d01273759973b851bd7fbbd70a3951a1ee8b896559f3df6100699c"
+    },
+    {
+      "name": "rules_af",
+      "title": "Statutory Rules — AF",
+      "description": "Denomination-level statutory legal tender rules for AF.",
+      "path": "data/rules/af.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 12980,
+      "hash": "sha256:f25f39a7cc31e56b3de6031a0e73fc0292a23be231a4d50f91ec59435ef47650"
+    },
+    {
+      "name": "rules_al",
+      "title": "Statutory Rules — AL",
+      "description": "Denomination-level statutory legal tender rules for AL.",
+      "path": "data/rules/al.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 16239,
+      "hash": "sha256:0a3d7781191665ff3717e48df56f2942b571023899243ef8636b60cb0708524b"
+    },
+    {
+      "name": "rules_am",
+      "title": "Statutory Rules — AM",
+      "description": "Denomination-level statutory legal tender rules for AM.",
+      "path": "data/rules/am.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14839,
+      "hash": "sha256:e3943f3ea12d81a724bebcc7cea138fa77752a52145f70e55f6487568288118e"
+    },
+    {
+      "name": "rules_ao",
+      "title": "Statutory Rules — AO",
+      "description": "Denomination-level statutory legal tender rules for AO.",
+      "path": "data/rules/ao.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 16073,
+      "hash": "sha256:16d88e8a156c40be083ea49e54abf0a2eb88c68668289918933b909520f3419d"
+    },
+    {
+      "name": "rules_ar",
+      "title": "Statutory Rules — AR",
+      "description": "Denomination-level statutory legal tender rules for AR.",
+      "path": "data/rules/ar.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 14041,
+      "hash": "sha256:c3731104d4c4e6a595e3244aac95346cf34da58e0daacd9dc2efebf102b50ac4"
+    },
+    {
+      "name": "rules_au",
+      "title": "Statutory Rules — AU",
+      "description": "Denomination-level statutory legal tender rules for AU.",
+      "path": "data/rules/au.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13109,
+      "hash": "sha256:0b0a906d23c8969ea4c8abfe5eda27dd192b1aa392b093372c05273b0a0aca91"
+    },
+    {
+      "name": "rules_aw",
+      "title": "Statutory Rules — AW",
+      "description": "Denomination-level statutory legal tender rules for AW.",
+      "path": "data/rules/aw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 15317,
+      "hash": "sha256:b8e97fee1a5936e95c7934c68ebbace059ac9ce26ab149fee18b2dab098f0a60"
+    },
+    {
+      "name": "rules_az",
+      "title": "Statutory Rules — AZ",
+      "description": "Denomination-level statutory legal tender rules for AZ.",
+      "path": "data/rules/az.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 15995,
+      "hash": "sha256:04146e392d61f29b5e6eaa326538176576cedf02dfe91b993f3fa67d7c2640d0"
+    },
+    {
+      "name": "rules_ba",
+      "title": "Statutory Rules — BA",
+      "description": "Denomination-level statutory legal tender rules for BA.",
+      "path": "data/rules/ba.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13300,
+      "hash": "sha256:332f829825a079a89f4efc83d1223f968ea432aa15e251c92ffbf8eb6b3c94d0"
+    },
+    {
+      "name": "rules_bb",
+      "title": "Statutory Rules — BB",
+      "description": "Denomination-level statutory legal tender rules for BB.",
+      "path": "data/rules/bb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11359,
+      "hash": "sha256:13a54c4de6051de63019fed21d5dde4ddf4edefc65aa2b1c9e428251db9832d7"
+    },
+    {
+      "name": "rules_bd",
+      "title": "Statutory Rules — BD",
+      "description": "Denomination-level statutory legal tender rules for BD.",
+      "path": "data/rules/bd.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 17782,
+      "hash": "sha256:737b1ad3fdedd856aaa69d778e45ade9084013a2baf8677272b2a8685886ac22"
+    },
+    {
+      "name": "rules_bh",
+      "title": "Statutory Rules — BH",
+      "description": "Denomination-level statutory legal tender rules for BH.",
+      "path": "data/rules/bh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10228,
+      "hash": "sha256:335389ed75586f73320f66e88358844519dc564987751ccaf4db227fad4bfe01"
+    },
+    {
+      "name": "rules_bi",
+      "title": "Statutory Rules — BI",
+      "description": "Denomination-level statutory legal tender rules for BI.",
+      "path": "data/rules/bi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13687,
+      "hash": "sha256:4a745b8fbfc34702dadf47de2572dfd2cf76aae52d61ecebdb8a7becf9df8553"
+    },
+    {
+      "name": "rules_bm",
+      "title": "Statutory Rules — BM",
+      "description": "Denomination-level statutory legal tender rules for BM.",
+      "path": "data/rules/bm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11986,
+      "hash": "sha256:5dacff71e22a11f8127ce74179224971888a8d75c474af072f1b55bbc383b2a0"
+    },
+    {
+      "name": "rules_bn",
+      "title": "Statutory Rules — BN",
+      "description": "Denomination-level statutory legal tender rules for BN.",
+      "path": "data/rules/bn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 15276,
+      "hash": "sha256:010138b0dbd9749912ec649e57f945e0538aed58528b5342c53c50695e902cd1"
+    },
+    {
+      "name": "rules_bo",
+      "title": "Statutory Rules — BO",
+      "description": "Denomination-level statutory legal tender rules for BO.",
+      "path": "data/rules/bo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11105,
+      "hash": "sha256:9316497ba7e8a274386162a5870eefbcac3e30299e0b3be86f8cc1f20a6dc2e2"
+    },
+    {
+      "name": "rules_br",
+      "title": "Statutory Rules — BR",
+      "description": "Denomination-level statutory legal tender rules for BR.",
+      "path": "data/rules/br.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13279,
+      "hash": "sha256:078123d600cec64b975000871c3ac439990d11b8a2a9afe55918de62a9552d6f"
+    },
+    {
+      "name": "rules_bs",
+      "title": "Statutory Rules — BS",
+      "description": "Denomination-level statutory legal tender rules for BS.",
+      "path": "data/rules/bs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 15947,
+      "hash": "sha256:df46a25c8a368d5c6e5300587f56825e103e02dcb3373a175760360d97220a3d"
+    },
+    {
+      "name": "rules_bt",
+      "title": "Statutory Rules — BT",
+      "description": "Denomination-level statutory legal tender rules for BT.",
+      "path": "data/rules/bt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 14608,
+      "hash": "sha256:b8b19f35dbdb0e9343918345e2158e180fd6c8a80b2fc1d42954e9736a28d4be"
+    },
+    {
+      "name": "rules_bw",
+      "title": "Statutory Rules — BW",
+      "description": "Denomination-level statutory legal tender rules for BW.",
+      "path": "data/rules/bw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 12081,
+      "hash": "sha256:401677b2ca64222bd7ff6249c1fdcd0dd234cd01188c62bfe87ecbac2b964863"
+    },
+    {
+      "name": "rules_by",
+      "title": "Statutory Rules — BY",
+      "description": "Denomination-level statutory legal tender rules for BY.",
+      "path": "data/rules/by.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 27386,
+      "hash": "sha256:a4b7b561d72800383e46975116b085e6ca3bb8f9a41de0e04bba505db3f6d578"
+    },
+    {
+      "name": "rules_bz",
+      "title": "Statutory Rules — BZ",
+      "description": "Denomination-level statutory legal tender rules for BZ.",
+      "path": "data/rules/bz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13547,
+      "hash": "sha256:75cc3425f39abc51f1e9a26128f96e807eb597091014754a6e61918ca8e87d30"
+    },
+    {
+      "name": "rules_ca",
+      "title": "Statutory Rules — CA",
+      "description": "Denomination-level statutory legal tender rules for CA.",
+      "path": "data/rules/ca.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 22979,
+      "hash": "sha256:064cceeda7c395500aff489741f3040a4e3e6fc8558ff9bfa85b14ba6c5c38c9"
+    },
+    {
+      "name": "rules_cd",
+      "title": "Statutory Rules — CD",
+      "description": "Denomination-level statutory legal tender rules for CD.",
+      "path": "data/rules/cd.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 15081,
+      "hash": "sha256:3f39ffda84b041611436ba2d5e98065c08b2fd36d00d8e8c469f85353ae54536"
+    },
+    {
+      "name": "rules_ch",
+      "title": "Statutory Rules — CH",
+      "description": "Denomination-level statutory legal tender rules for CH.",
+      "path": "data/rules/ch.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13602,
+      "hash": "sha256:9197b987d34da4a4e48fc9e6673552dd0b8425e48056a65226ff0abbe8acee98"
+    },
+    {
+      "name": "rules_cl",
+      "title": "Statutory Rules — CL",
+      "description": "Denomination-level statutory legal tender rules for CL.",
+      "path": "data/rules/cl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 8923,
+      "hash": "sha256:37c5c600adb124e8a0d83ee5d89ece2fbc698d4d341c96324ea0f0c1af96c149"
+    },
+    {
+      "name": "rules_cn",
+      "title": "Statutory Rules — CN",
+      "description": "Denomination-level statutory legal tender rules for CN.",
+      "path": "data/rules/cn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 16,
+      "bytes": 21172,
+      "hash": "sha256:a1cf93dc49f72a436fdbded66b550f4d217251ca58677dd299f85b58c4c1fe51"
+    },
+    {
+      "name": "rules_co",
+      "title": "Statutory Rules — CO",
+      "description": "Denomination-level statutory legal tender rules for CO.",
+      "path": "data/rules/co.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10684,
+      "hash": "sha256:90bcb97a603fbf3f58411f5009babadad58c0cc54b2ea8dea2e2c7334d73d52d"
+    },
+    {
+      "name": "rules_cr",
+      "title": "Statutory Rules — CR",
+      "description": "Denomination-level statutory legal tender rules for CR.",
+      "path": "data/rules/cr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10121,
+      "hash": "sha256:6e4354704e8f179ec0e87a247d30e72479d5ad21f674b37301a1c7d04ec2193d"
+    },
+    {
+      "name": "rules_cu",
+      "title": "Statutory Rules — CU",
+      "description": "Denomination-level statutory legal tender rules for CU.",
+      "path": "data/rules/cu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 16,
+      "bytes": 19481,
+      "hash": "sha256:4b2e23efc72e153ac6dfb7c87193006dc74db900fbce2082269d787ddfe7d836"
+    },
+    {
+      "name": "rules_cv",
+      "title": "Statutory Rules — CV",
+      "description": "Denomination-level statutory legal tender rules for CV.",
+      "path": "data/rules/cv.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 16981,
+      "hash": "sha256:ac3762bf6f96d407c90f85deee097e1eb7db7faf139beb6617ac6be04c7372f4"
+    },
+    {
+      "name": "rules_cz",
+      "title": "Statutory Rules — CZ",
+      "description": "Denomination-level statutory legal tender rules for CZ.",
+      "path": "data/rules/cz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14035,
+      "hash": "sha256:5d5299b5fd8656e9bb7df36f488fdcfc374b6b917e14dbb32f464d6c06a9fd64"
+    },
+    {
+      "name": "rules_dj",
+      "title": "Statutory Rules — DJ",
+      "description": "Denomination-level statutory legal tender rules for DJ.",
+      "path": "data/rules/dj.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 15637,
+      "hash": "sha256:7a9fd8bee5a574e59120ef008626f9d328ad8cabbe2b0beaaabe750fc71b1c75"
+    },
+    {
+      "name": "rules_dk",
+      "title": "Statutory Rules — DK",
+      "description": "Denomination-level statutory legal tender rules for DK.",
+      "path": "data/rules/dk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11294,
+      "hash": "sha256:3bb8ed9e2b7369c0adf25265024076757760700f1da97b6b10a3f9a36e6ef75e"
+    },
+    {
+      "name": "rules_do",
+      "title": "Statutory Rules — DO",
+      "description": "Denomination-level statutory legal tender rules for DO.",
+      "path": "data/rules/do.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 13247,
+      "hash": "sha256:02a36ed08933d3976cf13e7aa29284644fd9ec4e88c319c04c5326eb7bdc563a"
+    },
+    {
+      "name": "rules_dz",
+      "title": "Statutory Rules — DZ",
+      "description": "Denomination-level statutory legal tender rules for DZ.",
+      "path": "data/rules/dz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11047,
+      "hash": "sha256:9af3a423d91fc6b12c812d96f2290552dce2137fc2d053dc493a5c9300110657"
+    },
+    {
+      "name": "rules_eg",
+      "title": "Statutory Rules — EG",
+      "description": "Denomination-level statutory legal tender rules for EG.",
+      "path": "data/rules/eg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11196,
+      "hash": "sha256:7dadbfcc0d716c0fe28d65e20d7e2dd77189f872a4966bf8cd33e42ad3f7d74e"
+    },
+    {
+      "name": "rules_er",
+      "title": "Statutory Rules — ER",
+      "description": "Denomination-level statutory legal tender rules for ER.",
+      "path": "data/rules/er.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 19257,
+      "hash": "sha256:d1d9aac09c4eff93ed4bbed3dc0e6ae875a0f5b65351867b6c62ca708b4741c6"
+    },
+    {
+      "name": "rules_et",
+      "title": "Statutory Rules — ET",
+      "description": "Denomination-level statutory legal tender rules for ET.",
+      "path": "data/rules/et.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13951,
+      "hash": "sha256:daf7737905e7130b7ebcb425712129f9622ab1c0d7625843474cbe536ffa2a8a"
+    },
+    {
+      "name": "rules_eu",
+      "title": "Statutory Rules — EU",
+      "description": "Denomination-level statutory legal tender rules for EU.",
+      "path": "data/rules/eu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 16805,
+      "hash": "sha256:70746ca63f5bd573ef0d44f6e408b1a77e0916fbda6a036bc3f790d1e4c3d9e3"
+    },
+    {
+      "name": "rules_fj",
+      "title": "Statutory Rules — FJ",
+      "description": "Denomination-level statutory legal tender rules for FJ.",
+      "path": "data/rules/fj.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 15866,
+      "hash": "sha256:0f2d1f218deb006671439e357f2a528a9c60d755d0c3a6c95576f69142242af3"
+    },
+    {
+      "name": "rules_fk",
+      "title": "Statutory Rules — FK",
+      "description": "Denomination-level statutory legal tender rules for FK.",
+      "path": "data/rules/fk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13851,
+      "hash": "sha256:e5085a2c5f38ca85b7c9965174d07a26596a5e4f0000e2755d2898640b57e32d"
+    },
+    {
+      "name": "rules_gb",
+      "title": "Statutory Rules — GB",
+      "description": "Denomination-level statutory legal tender rules for GB.",
+      "path": "data/rules/gb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 54,
+      "bytes": 65377,
+      "hash": "sha256:84571fd2c88506c943c3b23950fd10159b0a909cfeca2845a057e8d60e1e6f72"
+    },
+    {
+      "name": "rules_ge",
+      "title": "Statutory Rules — GE",
+      "description": "Denomination-level statutory legal tender rules for GE.",
+      "path": "data/rules/ge.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 14199,
+      "hash": "sha256:29006e07338cb365ba11fe450f95a7f74c426e6d7aa2c6b162d867f3bb1609cd"
+    },
+    {
+      "name": "rules_gg",
+      "title": "Statutory Rules — GG",
+      "description": "Denomination-level statutory legal tender rules for GG.",
+      "path": "data/rules/gg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 15165,
+      "hash": "sha256:be3ad6cdb96b732bc286d895514d372992736dd3b9a52aa25d0004935c581234"
+    },
+    {
+      "name": "rules_gh",
+      "title": "Statutory Rules — GH",
+      "description": "Denomination-level statutory legal tender rules for GH.",
+      "path": "data/rules/gh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 16631,
+      "hash": "sha256:3aeb51ae9867c78798a4111279d18e783432a3488fb7060675bd20abe98785f7"
+    },
+    {
+      "name": "rules_gi",
+      "title": "Statutory Rules — GI",
+      "description": "Denomination-level statutory legal tender rules for GI.",
+      "path": "data/rules/gi.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 18201,
+      "hash": "sha256:3acd1ed4088f48b27dd28090aee59ab0851f9376a3f93f8742201b45453c6cff"
+    },
+    {
+      "name": "rules_gm",
+      "title": "Statutory Rules — GM",
+      "description": "Denomination-level statutory legal tender rules for GM.",
+      "path": "data/rules/gm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 10448,
+      "hash": "sha256:14d279eee690b7891527711387d48a7d4bc3f870c3cd811ee8d8ef0d9dcad67a"
+    },
+    {
+      "name": "rules_gn",
+      "title": "Statutory Rules — GN",
+      "description": "Denomination-level statutory legal tender rules for GN.",
+      "path": "data/rules/gn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13977,
+      "hash": "sha256:74ee799ab7bfad58e9a40591be00f12b88e84431e350c3c7f385ca808c9f28b3"
+    },
+    {
+      "name": "rules_gt",
+      "title": "Statutory Rules — GT",
+      "description": "Denomination-level statutory legal tender rules for GT.",
+      "path": "data/rules/gt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 20889,
+      "hash": "sha256:cdae51efe49e045b9308b96b0b7ae3f086415947726d811510b6abd4e432e625"
+    },
+    {
+      "name": "rules_gy",
+      "title": "Statutory Rules — GY",
+      "description": "Denomination-level statutory legal tender rules for GY.",
+      "path": "data/rules/gy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10717,
+      "hash": "sha256:12381b88bf4f9f475a39d1a1ba900314da042eaebb1d06e4d5e62da0e6e8f606"
+    },
+    {
+      "name": "rules_hk",
+      "title": "Statutory Rules — HK",
+      "description": "Denomination-level statutory legal tender rules for HK.",
+      "path": "data/rules/hk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 16839,
+      "hash": "sha256:f46d07a5ae2e6670a76ee1b1c3d9d62cf0997006ff0f492fb552a788a462370f"
+    },
+    {
+      "name": "rules_hn",
+      "title": "Statutory Rules — HN",
+      "description": "Denomination-level statutory legal tender rules for HN.",
+      "path": "data/rules/hn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 12400,
+      "hash": "sha256:0b067f50a226ebd7bcb620ac2af9af3ffe5d272796be64e8754d41f4012eb2e6"
+    },
+    {
+      "name": "rules_ht",
+      "title": "Statutory Rules — HT",
+      "description": "Denomination-level statutory legal tender rules for HT.",
+      "path": "data/rules/ht.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 21056,
+      "hash": "sha256:76882048f2437b4ddd833cd33897fb8ffa7b818264c8a0fecfbf23eeabaa3ace"
+    },
+    {
+      "name": "rules_hu",
+      "title": "Statutory Rules — HU",
+      "description": "Denomination-level statutory legal tender rules for HU.",
+      "path": "data/rules/hu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13694,
+      "hash": "sha256:3f4c1e026a43e5181f8a4d82d53695fa534edde9a948d219232abb13e71c999e"
+    },
+    {
+      "name": "rules_id",
+      "title": "Statutory Rules — ID",
+      "description": "Denomination-level statutory legal tender rules for ID.",
+      "path": "data/rules/id.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 12255,
+      "hash": "sha256:bcac8885a9359b3b3dc7e7199239df5441a63617d7dbdccdf9feadf1f808308d"
+    },
+    {
+      "name": "rules_il",
+      "title": "Statutory Rules — IL",
+      "description": "Denomination-level statutory legal tender rules for IL.",
+      "path": "data/rules/il.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10133,
+      "hash": "sha256:55d7586c62202067ab71941eb4a340cd9f0e0bd4cf5914bfb9036b50f6c8c7bb"
+    },
+    {
+      "name": "rules_im",
+      "title": "Statutory Rules — IM",
+      "description": "Denomination-level statutory legal tender rules for IM.",
+      "path": "data/rules/im.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14080,
+      "hash": "sha256:8729688e2b7c2a09504ff4eede107a2f022391d634794d4df7effe9902a2798d"
+    },
+    {
+      "name": "rules_in",
+      "title": "Statutory Rules — IN",
+      "description": "Denomination-level statutory legal tender rules for IN.",
+      "path": "data/rules/in.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 16,
+      "bytes": 17664,
+      "hash": "sha256:e88e6d478a3e483b8c4a9cbcf8cd84c734cc09e534f60522b12f4e27559cbbe1"
+    },
+    {
+      "name": "rules_iq",
+      "title": "Statutory Rules — IQ",
+      "description": "Denomination-level statutory legal tender rules for IQ.",
+      "path": "data/rules/iq.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 9284,
+      "hash": "sha256:5747ae7492bd13a533eafece1f7b01aa32090b93dd5aed28839c91d53b009a43"
+    },
+    {
+      "name": "rules_ir",
+      "title": "Statutory Rules — IR",
+      "description": "Denomination-level statutory legal tender rules for IR.",
+      "path": "data/rules/ir.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 22333,
+      "hash": "sha256:0973e5d78382bcb0a777f50c3d7c7cdfa80e80965c67a0daeaa91da215f21bb9"
+    },
+    {
+      "name": "rules_is",
+      "title": "Statutory Rules — IS",
+      "description": "Denomination-level statutory legal tender rules for IS.",
+      "path": "data/rules/is.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 8327,
+      "hash": "sha256:e71abf64527af9a7c4d74e6dce61858b2d94e3c80376bf0c44c3bf6d229764bf"
+    },
+    {
+      "name": "rules_je",
+      "title": "Statutory Rules — JE",
+      "description": "Denomination-level statutory legal tender rules for JE.",
+      "path": "data/rules/je.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 11926,
+      "hash": "sha256:8b7e7e5ac39b68e7b836d2816c6d17b94d18c15476913e6aba33af1d951c58b6"
+    },
+    {
+      "name": "rules_jm",
+      "title": "Statutory Rules — JM",
+      "description": "Denomination-level statutory legal tender rules for JM.",
+      "path": "data/rules/jm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14127,
+      "hash": "sha256:1523f6125b8d92029929a0278501698321ae1b163c52d3a8256de9216e1d426d"
+    },
+    {
+      "name": "rules_jo",
+      "title": "Statutory Rules — JO",
+      "description": "Denomination-level statutory legal tender rules for JO.",
+      "path": "data/rules/jo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10919,
+      "hash": "sha256:c46dbb2f930433bdc82c7a9ae57ac2e5f9d233e97547d6e636d9587ecdf08569"
+    },
+    {
+      "name": "rules_jp",
+      "title": "Statutory Rules — JP",
+      "description": "Denomination-level statutory legal tender rules for JP.",
+      "path": "data/rules/jp.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10349,
+      "hash": "sha256:9fd43c89000ef481fa7c2889da12befd273f5833b6824e8e010036581efa344e"
+    },
+    {
+      "name": "rules_ke",
+      "title": "Statutory Rules — KE",
+      "description": "Denomination-level statutory legal tender rules for KE.",
+      "path": "data/rules/ke.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 10740,
+      "hash": "sha256:ddb81787dbdcacbdeed73bace66ee0d046dd658c6614d3c9e06f452cdd009502"
+    },
+    {
+      "name": "rules_kg",
+      "title": "Statutory Rules — KG",
+      "description": "Denomination-level statutory legal tender rules for KG.",
+      "path": "data/rules/kg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 14128,
+      "hash": "sha256:9a31f95854a372cf92e948a4f268101490dd07d7258e460900f03258817ae2a4"
+    },
+    {
+      "name": "rules_kh",
+      "title": "Statutory Rules — KH",
+      "description": "Denomination-level statutory legal tender rules for KH.",
+      "path": "data/rules/kh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 13570,
+      "hash": "sha256:82974b4edec3b1e329ff71e9619fe7f371ff9f0c15ff5cae7e97df3ac6678049"
+    },
+    {
+      "name": "rules_km",
+      "title": "Statutory Rules — KM",
+      "description": "Denomination-level statutory legal tender rules for KM.",
+      "path": "data/rules/km.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13165,
+      "hash": "sha256:ff8fc92ab6baf555c9f2c9bdd6a6374a1d86820654d0456743a8e4f730e17e96"
+    },
+    {
+      "name": "rules_kp",
+      "title": "Statutory Rules — KP",
+      "description": "Denomination-level statutory legal tender rules for KP.",
+      "path": "data/rules/kp.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 21150,
+      "hash": "sha256:d5f20aa2fee77a73ca6a4a5301272cad1d2be2c834c5cc5cf5f47c452c6fa6e3"
+    },
+    {
+      "name": "rules_kr",
+      "title": "Statutory Rules — KR",
+      "description": "Denomination-level statutory legal tender rules for KR.",
+      "path": "data/rules/kr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10611,
+      "hash": "sha256:47f7eaa3037abfcd1fb69b04e8e9215c8d7d7c3bb5098ae2448c2c18f5e12691"
+    },
+    {
+      "name": "rules_kw",
+      "title": "Statutory Rules — KW",
+      "description": "Denomination-level statutory legal tender rules for KW.",
+      "path": "data/rules/kw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11617,
+      "hash": "sha256:a98d9469d484a4fe0aa6776b2328906bbb5b957d6622189d92e513c0513cacc1"
+    },
+    {
+      "name": "rules_ky",
+      "title": "Statutory Rules — KY",
+      "description": "Denomination-level statutory legal tender rules for KY.",
+      "path": "data/rules/ky.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 12277,
+      "hash": "sha256:68be0cbb30a7b72e2cf41b74cf6ba5ab369969bd411a0b23dadb18716f044a5a"
+    },
+    {
+      "name": "rules_kz",
+      "title": "Statutory Rules — KZ",
+      "description": "Denomination-level statutory legal tender rules for KZ.",
+      "path": "data/rules/kz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 17929,
+      "hash": "sha256:8b5ade724aaabe25a5cfdb1e130877ec9604fcf443ff191637fa219f07266fb5"
+    },
+    {
+      "name": "rules_la",
+      "title": "Statutory Rules — LA",
+      "description": "Denomination-level statutory legal tender rules for LA.",
+      "path": "data/rules/la.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10916,
+      "hash": "sha256:6576002e3f9db4c11f6403d5794e6c58e8bb3a4b83c7cc48c2cfab84516d66a1"
+    },
+    {
+      "name": "rules_lb",
+      "title": "Statutory Rules — LB",
+      "description": "Denomination-level statutory legal tender rules for LB.",
+      "path": "data/rules/lb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 15674,
+      "hash": "sha256:3273f2a9f9dbfb78cbd9fcf2b04340b4600e9cd011dd65904a8b7f4726393750"
+    },
+    {
+      "name": "rules_li",
+      "title": "Statutory Rules — LI",
+      "description": "Denomination-level statutory legal tender rules for LI.",
+      "path": "data/rules/li.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13106,
+      "hash": "sha256:8a2494d82d5441f882304acf72c2dc34bede57bda05ec8e5d1e42a273e7ceb52"
+    },
+    {
+      "name": "rules_lk",
+      "title": "Statutory Rules — LK",
+      "description": "Denomination-level statutory legal tender rules for LK.",
+      "path": "data/rules/lk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11939,
+      "hash": "sha256:1a6c339ef3a82d1986ca01076aa75fc05fd84e12ada36c52097328cd4bf0130a"
+    },
+    {
+      "name": "rules_lr",
+      "title": "Statutory Rules — LR",
+      "description": "Denomination-level statutory legal tender rules for LR.",
+      "path": "data/rules/lr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 7,
+      "bytes": 7574,
+      "hash": "sha256:04f160b72984e6bcc33317e748abca070cbb6feec3200b50b71371a10159bed4"
+    },
+    {
+      "name": "rules_ls",
+      "title": "Statutory Rules — LS",
+      "description": "Denomination-level statutory legal tender rules for LS.",
+      "path": "data/rules/ls.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 12733,
+      "hash": "sha256:b64326e0336c17aa4069e3d1a6a0dbeb0ec48766077980d0cb17e039c1ead53f"
+    },
+    {
+      "name": "rules_ly",
+      "title": "Statutory Rules — LY",
+      "description": "Denomination-level statutory legal tender rules for LY.",
+      "path": "data/rules/ly.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 10227,
+      "hash": "sha256:437157199305bf4b78ec2692695051f5f5e8bf26d75f766b7c8c0233a0931f11"
+    },
+    {
+      "name": "rules_ma",
+      "title": "Statutory Rules — MA",
+      "description": "Denomination-level statutory legal tender rules for MA.",
+      "path": "data/rules/ma.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 12111,
+      "hash": "sha256:2144e9ff0384fb14899dec04a2d0b2db9d460bb8b9f804820a718eef9bf1ef7d"
+    },
+    {
+      "name": "rules_md",
+      "title": "Statutory Rules — MD",
+      "description": "Denomination-level statutory legal tender rules for MD.",
+      "path": "data/rules/md.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 18,
+      "bytes": 20248,
+      "hash": "sha256:526e4ea2ebeb2b1aca03b82f2f58fe5d0e6f6e3854521b1d65b171912e5c4eb1"
+    },
+    {
+      "name": "rules_mg",
+      "title": "Statutory Rules — MG",
+      "description": "Denomination-level statutory legal tender rules for MG.",
+      "path": "data/rules/mg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 20324,
+      "hash": "sha256:6749696c68f3f3330dd670bc1a363726c23acd58856c6a61d08c4f5ef1609754"
+    },
+    {
+      "name": "rules_mk",
+      "title": "Statutory Rules — MK",
+      "description": "Denomination-level statutory legal tender rules for MK.",
+      "path": "data/rules/mk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13531,
+      "hash": "sha256:178917e30263bad3ea1f1149eddfb41a44c96849c630984ebae4f09f21ac44b4"
+    },
+    {
+      "name": "rules_mm",
+      "title": "Statutory Rules — MM",
+      "description": "Denomination-level statutory legal tender rules for MM.",
+      "path": "data/rules/mm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13220,
+      "hash": "sha256:60d9ed664966b3c1aec22d6839a673101adb3f191f883c25fb354f11b7ad8add"
+    },
+    {
+      "name": "rules_mn",
+      "title": "Statutory Rules — MN",
+      "description": "Denomination-level statutory legal tender rules for MN.",
+      "path": "data/rules/mn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 14439,
+      "hash": "sha256:5ae7bcf09e0fc46c80c953f7d780438eab720a0efd3333fed96a98bc450034dd"
+    },
+    {
+      "name": "rules_mo",
+      "title": "Statutory Rules — MO",
+      "description": "Denomination-level statutory legal tender rules for MO.",
+      "path": "data/rules/mo.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14259,
+      "hash": "sha256:0c2709d72cf3ca3567d00c962ad83d9525cf7a4fa078ab5d6e20f424c7fe82f2"
+    },
+    {
+      "name": "rules_mr",
+      "title": "Statutory Rules — MR",
+      "description": "Denomination-level statutory legal tender rules for MR.",
+      "path": "data/rules/mr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 14259,
+      "hash": "sha256:44db3d6d0da4f9e39a17fecb0dcc6bc14fd8f43252bc5a5f0439a78ada452b1d"
+    },
+    {
+      "name": "rules_mu",
+      "title": "Statutory Rules — MU",
+      "description": "Denomination-level statutory legal tender rules for MU.",
+      "path": "data/rules/mu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 13359,
+      "hash": "sha256:a186be9748cec16043ead4fb533d30cb3c3c386e94c372fb476816ac9b45bd18"
+    },
+    {
+      "name": "rules_mv",
+      "title": "Statutory Rules — MV",
+      "description": "Denomination-level statutory legal tender rules for MV.",
+      "path": "data/rules/mv.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 18886,
+      "hash": "sha256:6e18fd947cd38439bd6b68373c7e929176fac03cbc19e10b7da7654da0a3eff3"
+    },
+    {
+      "name": "rules_mw",
+      "title": "Statutory Rules — MW",
+      "description": "Denomination-level statutory legal tender rules for MW.",
+      "path": "data/rules/mw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 17428,
+      "hash": "sha256:41556fb24b6a69aeb91f7f868b176e8f61b4b03f40907d028ef979fbe53cee50"
+    },
+    {
+      "name": "rules_mx",
+      "title": "Statutory Rules — MX",
+      "description": "Denomination-level statutory legal tender rules for MX.",
+      "path": "data/rules/mx.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 12996,
+      "hash": "sha256:cf9f0b970eb63064b608cfee191fb1afdcdfc761b35cdb669bba2ed54fa7fce7"
+    },
+    {
+      "name": "rules_my",
+      "title": "Statutory Rules — MY",
+      "description": "Denomination-level statutory legal tender rules for MY.",
+      "path": "data/rules/my.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 8887,
+      "hash": "sha256:97e545c5763f8361e14f9df84091a168d59b0dbdb2f08a11435dde6349972a56"
+    },
+    {
+      "name": "rules_mz",
+      "title": "Statutory Rules — MZ",
+      "description": "Denomination-level statutory legal tender rules for MZ.",
+      "path": "data/rules/mz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 14725,
+      "hash": "sha256:cae981ce1b2b7fb7af979c9ecfe6855cb2b6b0e87c01b8b4e13653186e0fe748"
+    },
+    {
+      "name": "rules_na",
+      "title": "Statutory Rules — NA",
+      "description": "Denomination-level statutory legal tender rules for NA.",
+      "path": "data/rules/na.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11310,
+      "hash": "sha256:a48c6b1df7fb732d9a7d12e31e92adf66eeb0cb0a2e885c28bfa556fa580500d"
+    },
+    {
+      "name": "rules_ng",
+      "title": "Statutory Rules — NG",
+      "description": "Denomination-level statutory legal tender rules for NG.",
+      "path": "data/rules/ng.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10392,
+      "hash": "sha256:f61c2f6ffc97285ac21711845fcfa9d565adcb3e4b6526704f6b95526ec66821"
+    },
+    {
+      "name": "rules_ni",
+      "title": "Statutory Rules — NI",
+      "description": "Denomination-level statutory legal tender rules for NI.",
+      "path": "data/rules/ni.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 19323,
+      "hash": "sha256:157474e02ba4745a46c961510d93adeaec694f05e9013a4729a7c95b700369e1"
+    },
+    {
+      "name": "rules_no",
+      "title": "Statutory Rules — NO",
+      "description": "Denomination-level statutory legal tender rules for NO.",
+      "path": "data/rules/no.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 9611,
+      "hash": "sha256:77a1378404c9bf0a7517ed9a8f8f0e21d02754441ef8bd8f4f385b4b65195110"
+    },
+    {
+      "name": "rules_np",
+      "title": "Statutory Rules — NP",
+      "description": "Denomination-level statutory legal tender rules for NP.",
+      "path": "data/rules/np.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 15019,
+      "hash": "sha256:da66ad574637333434805392c6fbca5c9516162e2f04437d78723da62cf7745f"
+    },
+    {
+      "name": "rules_nz",
+      "title": "Statutory Rules — NZ",
+      "description": "Denomination-level statutory legal tender rules for NZ.",
+      "path": "data/rules/nz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11409,
+      "hash": "sha256:77b869e5a0ca1550cf57a8d8cd25ca677d68ed820435b991d76e035ea9d47a70"
+    },
+    {
+      "name": "rules_om",
+      "title": "Statutory Rules — OM",
+      "description": "Denomination-level statutory legal tender rules for OM.",
+      "path": "data/rules/om.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 17783,
+      "hash": "sha256:3541ff8bb37661d823682cd11449fe23a100bbfdfda3131cc238230ffece58f8"
+    },
+    {
+      "name": "rules_pa",
+      "title": "Statutory Rules — PA",
+      "description": "Denomination-level statutory legal tender rules for PA.",
+      "path": "data/rules/pa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 6,
+      "bytes": 11200,
+      "hash": "sha256:235a7d90b273fa1c4e5abdf556bd725d621706c1fabf01a4edb2adc8fb2bb488"
+    },
+    {
+      "name": "rules_pe",
+      "title": "Statutory Rules — PE",
+      "description": "Denomination-level statutory legal tender rules for PE.",
+      "path": "data/rules/pe.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 11626,
+      "hash": "sha256:c080f1a3d78268bf003cfcc4e3352cbf96eae7c1cdffbce10841c81c90997cdb"
+    },
+    {
+      "name": "rules_pg",
+      "title": "Statutory Rules — PG",
+      "description": "Denomination-level statutory legal tender rules for PG.",
+      "path": "data/rules/pg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 14029,
+      "hash": "sha256:31beed3816b00d6a6189f53a2bd8376352118e94a7368efdbbcf9a754504a06c"
+    },
+    {
+      "name": "rules_ph",
+      "title": "Statutory Rules — PH",
+      "description": "Denomination-level statutory legal tender rules for PH.",
+      "path": "data/rules/ph.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 18345,
+      "hash": "sha256:f901485f7d6ab53d066bf1b5e9f097cf4bd8ca248e6c0fef8dd8bd0165472f8a"
+    },
+    {
+      "name": "rules_pk",
+      "title": "Statutory Rules — PK",
+      "description": "Denomination-level statutory legal tender rules for PK.",
+      "path": "data/rules/pk.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 12576,
+      "hash": "sha256:3f0910973541a9ff06e8afc153c459951aab14c990fdd35b0a9417c8c5e287ca"
+    },
+    {
+      "name": "rules_pl",
+      "title": "Statutory Rules — PL",
+      "description": "Denomination-level statutory legal tender rules for PL.",
+      "path": "data/rules/pl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 15,
+      "bytes": 14549,
+      "hash": "sha256:096bf19c1eb572b94a2aeb1238f1176f9d79cbd80e6424d794d6c556d5e38c68"
+    },
+    {
+      "name": "rules_py",
+      "title": "Statutory Rules — PY",
+      "description": "Denomination-level statutory legal tender rules for PY.",
+      "path": "data/rules/py.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 14164,
+      "hash": "sha256:9357a2ee1140b29ec2dac95a4c0262abb21fe13d36dc0c54bdf8f82915a6b529"
+    },
+    {
+      "name": "rules_qa",
+      "title": "Statutory Rules — QA",
+      "description": "Denomination-level statutory legal tender rules for QA.",
+      "path": "data/rules/qa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 10297,
+      "hash": "sha256:d6e73a8091b381462e0c33545b2a7aea97ffd20ce02254421ead3bfadc329fc9"
+    },
+    {
+      "name": "rules_ro",
+      "title": "Statutory Rules — RO",
+      "description": "Denomination-level statutory legal tender rules for RO.",
+      "path": "data/rules/ro.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 15910,
+      "hash": "sha256:a7b272a68abfab67d88b97cac5bddbf23ae1e53303339a644542dab2294412ed"
+    },
+    {
+      "name": "rules_rs",
+      "title": "Statutory Rules — RS",
+      "description": "Denomination-level statutory legal tender rules for RS.",
+      "path": "data/rules/rs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 12838,
+      "hash": "sha256:30dcc1270a3f87e3195ba05143419fb1ae04e2a68f8c5ebf6c4791f071ede007"
+    },
+    {
+      "name": "rules_ru",
+      "title": "Statutory Rules — RU",
+      "description": "Denomination-level statutory legal tender rules for RU.",
+      "path": "data/rules/ru.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 17107,
+      "hash": "sha256:8dd135f4d31ea5ae2edc75904489bbaa618cda99fe3ec0e4d2952e8a946ed614"
+    },
+    {
+      "name": "rules_rw",
+      "title": "Statutory Rules — RW",
+      "description": "Denomination-level statutory legal tender rules for RW.",
+      "path": "data/rules/rw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 13036,
+      "hash": "sha256:496f68ba64ea177466fc8c1f7d1f557cd0ec7b51eead299b990c0617aa55b652"
+    },
+    {
+      "name": "rules_sa",
+      "title": "Statutory Rules — SA",
+      "description": "Denomination-level statutory legal tender rules for SA.",
+      "path": "data/rules/sa.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13480,
+      "hash": "sha256:65227ca8d67ba5a02e53f362844329e691bff4013df582d32acf2ea883ec4bb5"
+    },
+    {
+      "name": "rules_sb",
+      "title": "Statutory Rules — SB",
+      "description": "Denomination-level statutory legal tender rules for SB.",
+      "path": "data/rules/sb.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 16767,
+      "hash": "sha256:6f8a67dd93cd70f046f946d0e12ee707ecbb79f4021368c52a5937fa0084a6b5"
+    },
+    {
+      "name": "rules_sc",
+      "title": "Statutory Rules — SC",
+      "description": "Denomination-level statutory legal tender rules for SC.",
+      "path": "data/rules/sc.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 15909,
+      "hash": "sha256:6ccdb9548f5b863cd8472ab076d8f6d4c837f17265d6e5abb21e8eebf72c1469"
+    },
+    {
+      "name": "rules_sd",
+      "title": "Statutory Rules — SD",
+      "description": "Denomination-level statutory legal tender rules for SD.",
+      "path": "data/rules/sd.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 14089,
+      "hash": "sha256:3046ca0944e1a25702a59949bdc17b3fbf41add3b2156df98502df2e7941a259"
+    },
+    {
+      "name": "rules_se",
+      "title": "Statutory Rules — SE",
+      "description": "Denomination-level statutory legal tender rules for SE.",
+      "path": "data/rules/se.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 12750,
+      "hash": "sha256:97c08610cc3afdacb9c1100d7b663336873a4f1bf844e7b5bddedb01efd538fc"
+    },
+    {
+      "name": "rules_sg",
+      "title": "Statutory Rules — SG",
+      "description": "Denomination-level statutory legal tender rules for SG.",
+      "path": "data/rules/sg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13408,
+      "hash": "sha256:01e35d024ad95de1c9296761fea1b712f34fe0eb2538d31b000f5580d65c967a"
+    },
+    {
+      "name": "rules_sh",
+      "title": "Statutory Rules — SH",
+      "description": "Denomination-level statutory legal tender rules for SH.",
+      "path": "data/rules/sh.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10444,
+      "hash": "sha256:d5ec73bfb5a211163186e8626aa8f1ade6b69fc30676afdb72cb040cbd08c7ce"
+    },
+    {
+      "name": "rules_sl",
+      "title": "Statutory Rules — SL",
+      "description": "Denomination-level statutory legal tender rules for SL.",
+      "path": "data/rules/sl.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 14220,
+      "hash": "sha256:082582e847b0a186040b569f7a14d0a26dc39db0c240e97eb207f17a798af9d4"
+    },
+    {
+      "name": "rules_so",
+      "title": "Statutory Rules — SO",
+      "description": "Denomination-level statutory legal tender rules for SO.",
+      "path": "data/rules/so.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 4,
+      "bytes": 6176,
+      "hash": "sha256:be6f849f7e5c4b8e52479fbc7ee0c6bc05635d6d1b0f238f36e53d48324b98ed"
+    },
+    {
+      "name": "rules_sr",
+      "title": "Statutory Rules — SR",
+      "description": "Denomination-level statutory legal tender rules for SR.",
+      "path": "data/rules/sr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 13753,
+      "hash": "sha256:ada4619a2dcf0925eb769eba4e355798eb005934b2f9376bbaa62caac79527e2"
+    },
+    {
+      "name": "rules_ss",
+      "title": "Statutory Rules — SS",
+      "description": "Denomination-level statutory legal tender rules for SS.",
+      "path": "data/rules/ss.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 16832,
+      "hash": "sha256:772d487a7c33eb65f84b73699eb38a860e8b7497a69913866fd14b2cd8dadddf"
+    },
+    {
+      "name": "rules_st",
+      "title": "Statutory Rules — ST",
+      "description": "Denomination-level statutory legal tender rules for ST.",
+      "path": "data/rules/st.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 13073,
+      "hash": "sha256:c1e2ad62dadc2d9d889b5a6f4d4a1deefd861d4ca8a44cd54a9f137da9c29862"
+    },
+    {
+      "name": "rules_sv",
+      "title": "Statutory Rules — SV",
+      "description": "Denomination-level statutory legal tender rules for SV.",
+      "path": "data/rules/sv.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 13060,
+      "hash": "sha256:ffbec8a6c6274f1fca373a83c56f41e2c4759b5fdc005cd986a2633a776071a4"
+    },
+    {
+      "name": "rules_sy",
+      "title": "Statutory Rules — SY",
+      "description": "Denomination-level statutory legal tender rules for SY.",
+      "path": "data/rules/sy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 16301,
+      "hash": "sha256:6324a3ffe98f6c938ba1904a1892bb400196e287adc339d9ff63040f2e696f5f"
+    },
+    {
+      "name": "rules_sz",
+      "title": "Statutory Rules — SZ",
+      "description": "Denomination-level statutory legal tender rules for SZ.",
+      "path": "data/rules/sz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 14484,
+      "hash": "sha256:46f55f778cbeeb332f838315c3a25b3bbacdb53eb81fe0373c64dba427abc118"
+    },
+    {
+      "name": "rules_th",
+      "title": "Statutory Rules — TH",
+      "description": "Denomination-level statutory legal tender rules for TH.",
+      "path": "data/rules/th.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 15330,
+      "hash": "sha256:cb91c937482d9ff98bfe8cd5a917aecf425f332e711ccefef8c1003952505680"
+    },
+    {
+      "name": "rules_tj",
+      "title": "Statutory Rules — TJ",
+      "description": "Denomination-level statutory legal tender rules for TJ.",
+      "path": "data/rules/tj.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 30843,
+      "hash": "sha256:86f3a6eecbc7c5f3131b1ef0a6378510807904ee939bdcceb58919797364c65c"
+    },
+    {
+      "name": "rules_tm",
+      "title": "Statutory Rules — TM",
+      "description": "Denomination-level statutory legal tender rules for TM.",
+      "path": "data/rules/tm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 23377,
+      "hash": "sha256:d87762101fd1b7672a340e7af5d07e39a99a111eca14c89e42fc13981cb550bf"
+    },
+    {
+      "name": "rules_tn",
+      "title": "Statutory Rules — TN",
+      "description": "Denomination-level statutory legal tender rules for TN.",
+      "path": "data/rules/tn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 17506,
+      "hash": "sha256:a81eb664a19593a401dd4bf2d3393010ea3cfd5eb337bd8d6a942f0842d1906e"
+    },
+    {
+      "name": "rules_to",
+      "title": "Statutory Rules — TO",
+      "description": "Denomination-level statutory legal tender rules for TO.",
+      "path": "data/rules/to.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 14025,
+      "hash": "sha256:18752d368021ab7b9724d5a1ccd9e197ad345d86b007ddca7ac91bcfff370612"
+    },
+    {
+      "name": "rules_tr",
+      "title": "Statutory Rules — TR",
+      "description": "Denomination-level statutory legal tender rules for TR.",
+      "path": "data/rules/tr.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 11905,
+      "hash": "sha256:42f844f9606a5ca3e14e27b4dcb53faafb6c280aebdb75233b799f6108614692"
+    },
+    {
+      "name": "rules_tt",
+      "title": "Statutory Rules — TT",
+      "description": "Denomination-level statutory legal tender rules for TT.",
+      "path": "data/rules/tt.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 10450,
+      "hash": "sha256:5a1580a7e43395f2a4bbb20ae820d23c12653d67f4822ed03e3ca10b823462df"
+    },
+    {
+      "name": "rules_tw",
+      "title": "Statutory Rules — TW",
+      "description": "Denomination-level statutory legal tender rules for TW.",
+      "path": "data/rules/tw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 10962,
+      "hash": "sha256:73b3504a7fbcae5c6e7bea3e1fd19dfe7ac05a2f4cca7e9a139d801efb7ca0d2"
+    },
+    {
+      "name": "rules_tz",
+      "title": "Statutory Rules — TZ",
+      "description": "Denomination-level statutory legal tender rules for TZ.",
+      "path": "data/rules/tz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 9,
+      "bytes": 9142,
+      "hash": "sha256:5616a6330406183e69701a0fcc7f1204492296c3019286d0070b4f6feba2e29e"
+    },
+    {
+      "name": "rules_ua",
+      "title": "Statutory Rules — UA",
+      "description": "Denomination-level statutory legal tender rules for UA.",
+      "path": "data/rules/ua.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13534,
+      "hash": "sha256:865d2707b5d4832ceda3831127efe7e3afc447b130c025afa58175fe1ffa55bc"
+    },
+    {
+      "name": "rules_ug",
+      "title": "Statutory Rules — UG",
+      "description": "Denomination-level statutory legal tender rules for UG.",
+      "path": "data/rules/ug.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 13070,
+      "hash": "sha256:23e40d4104ac3df25df03754ae28149d7a9c46d53080212ee1f7fb0f9e7698bb"
+    },
+    {
+      "name": "rules_us",
+      "title": "Statutory Rules — US",
+      "description": "Denomination-level statutory legal tender rules for US.",
+      "path": "data/rules/us.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 18150,
+      "hash": "sha256:f2317f9de8a000bad6d18726fbace449e9396ece204e2c3b019d212e90c45d22"
+    },
+    {
+      "name": "rules_uy",
+      "title": "Statutory Rules — UY",
+      "description": "Denomination-level statutory legal tender rules for UY.",
+      "path": "data/rules/uy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 11653,
+      "hash": "sha256:323b19f9115dea68c1b29306bb1480d4beecc88ec5b2b1a48272585395d39342"
+    },
+    {
+      "name": "rules_uz",
+      "title": "Statutory Rules — UZ",
+      "description": "Denomination-level statutory legal tender rules for UZ.",
+      "path": "data/rules/uz.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 13,
+      "bytes": 14441,
+      "hash": "sha256:ea0a876978b4a9eb2a89afd5b327b31f45ce9a850a46f6e9519dd6ea5c318511"
+    },
+    {
+      "name": "rules_ve",
+      "title": "Statutory Rules — VE",
+      "description": "Denomination-level statutory legal tender rules for VE.",
+      "path": "data/rules/ve.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 17,
+      "bytes": 25500,
+      "hash": "sha256:e0fc8205c7e9649c5c3b1adf98b7aac9ebfa0a5d0654fa995ba5ab72d7822d2b"
+    },
+    {
+      "name": "rules_vn",
+      "title": "Statutory Rules — VN",
+      "description": "Denomination-level statutory legal tender rules for VN.",
+      "path": "data/rules/vn.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 16125,
+      "hash": "sha256:66af5445f1e91f93635c907c4cbe78ca7ea1f9129145754802829c3f67f253d5"
+    },
+    {
+      "name": "rules_vu",
+      "title": "Statutory Rules — VU",
+      "description": "Denomination-level statutory legal tender rules for VU.",
+      "path": "data/rules/vu.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 13267,
+      "hash": "sha256:789a8de2a8c560e60b27298677b411862a77d8cd527627e09fa92da7765cbc15"
+    },
+    {
+      "name": "rules_ws",
+      "title": "Statutory Rules — WS",
+      "description": "Denomination-level statutory legal tender rules for WS.",
+      "path": "data/rules/ws.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 10690,
+      "hash": "sha256:8dec8b4b0d9cf316467def860cd8cf099b8e6cce2a9ad0b39f12249c3c711655"
+    },
+    {
+      "name": "rules_xu_xaf",
+      "title": "Statutory Rules — XU-XAF",
+      "description": "Denomination-level statutory legal tender rules for XU-XAF.",
+      "path": "data/rules/xu_xaf.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 19747,
+      "hash": "sha256:c84bd223e50319dea3fd7f9a6e5fbc0648c35e5ee7f018e768ce414cd9b7aadd"
+    },
+    {
+      "name": "rules_xu_xcd",
+      "title": "Statutory Rules — XU-XCD",
+      "description": "Denomination-level statutory legal tender rules for XU-XCD.",
+      "path": "data/rules/xu_xcd.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 11,
+      "bytes": 14127,
+      "hash": "sha256:70ff7c31a21e8ca0e8da063edcd3aee8bf8508a1b09de5fb99ee1c3a23ab832d"
+    },
+    {
+      "name": "rules_xu_xcg",
+      "title": "Statutory Rules — XU-XCG",
+      "description": "Denomination-level statutory legal tender rules for XU-XCG.",
+      "path": "data/rules/xu_xcg.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 12,
+      "bytes": 13484,
+      "hash": "sha256:4432278455f9666c2d218f3dbb559a9bbe7c64dfbfd4561fca0cd68f3b1c99dd"
+    },
+    {
+      "name": "rules_xu_xof",
+      "title": "Statutory Rules — XU-XOF",
+      "description": "Denomination-level statutory legal tender rules for XU-XOF.",
+      "path": "data/rules/xu_xof.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 16475,
+      "hash": "sha256:b57d2971a08c8558e6b435063ad3c6fb21e7f483cae2f018211b75760cb6cf79"
+    },
+    {
+      "name": "rules_xu_xpf",
+      "title": "Statutory Rules — XU-XPF",
+      "description": "Denomination-level statutory legal tender rules for XU-XPF.",
+      "path": "data/rules/xu_xpf.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 13656,
+      "hash": "sha256:4aa1f13561c518ed438e99e786f9d0873e09214a8d18479b033ef070de4b6bdb"
+    },
+    {
+      "name": "rules_ye",
+      "title": "Statutory Rules — YE",
+      "description": "Denomination-level statutory legal tender rules for YE.",
+      "path": "data/rules/ye.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 16518,
+      "hash": "sha256:a154dd4ad11b709c25d6d3dc3e0cec01f3d2a1cab33bbfcb367d48f01076d27b"
+    },
+    {
+      "name": "rules_za",
+      "title": "Statutory Rules — ZA",
+      "description": "Denomination-level statutory legal tender rules for ZA.",
+      "path": "data/rules/za.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 14,
+      "bytes": 18633,
+      "hash": "sha256:aead7ba876193b67a486e9cfb605739adac44d96feaae1d8419807b9f1315172"
+    },
+    {
+      "name": "rules_zm",
+      "title": "Statutory Rules — ZM",
+      "description": "Denomination-level statutory legal tender rules for ZM.",
+      "path": "data/rules/zm.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 10,
+      "bytes": 11576,
+      "hash": "sha256:667d5aac338a5ff090b79abdb7e84749b880c94248f997ff99a8f95661f51b34"
+    },
+    {
+      "name": "rules_zw",
+      "title": "Statutory Rules — ZW",
+      "description": "Denomination-level statutory legal tender rules for ZW.",
+      "path": "data/rules/zw.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "jsonSchema": "schema/legal_tender_rules.schema.json",
+      "rowCount": 16,
+      "bytes": 19207,
+      "hash": "sha256:f4a9d3391f4a7a787c02546782e4e6ef5f46637c0fdb345320fc89acfa509ca5"
+    }
+  ]
+}

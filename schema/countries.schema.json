@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/86hc-compliance/global-legal-tender-limits/schema/countries.schema.json",
+  "title": "Countries and Jurisdictions",
+  "description": "Master reference table of ISO 3166-1 countries/territories, ISO 3166-2 subdivisions, and supranational currency zones.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "code",
+      "alpha3",
+      "numeric_code",
+      "name_en",
+      "name_zh",
+      "parent_code",
+      "is_subdivision"
+    ],
+    "properties": {
+      "code": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,3})?$",
+        "description": "Primary key: ISO 3166-1 Alpha-2 code, ISO 3166-2 subdivision code, or supranational code (e.g. EU, GB-ENG)."
+      },
+      "alpha3": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{3}$",
+        "description": "ISO 3166-1 Alpha-3 code, or null for subdivisions and currency unions."
+      },
+      "numeric_code": {
+        "type": ["string", "null"],
+        "pattern": "^[0-9]{3}$",
+        "description": "ISO 3166-1 three-digit numeric code, or null for subdivisions and currency unions."
+      },
+      "name_en": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard English name."
+      },
+      "name_zh": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Standard Simplified Chinese name."
+      },
+      "parent_code": {
+        "type": ["string", "null"],
+        "pattern": "^[A-Z]{2}$",
+        "description": "Parent sovereign country code (self-referencing FK to countries.code), or null."
+      },
+      "is_subdivision": {
+        "type": "boolean",
+        "description": "True if this row represents a sub-national jurisdiction or supranational currency union."
+      }
+    }
+  }
+}

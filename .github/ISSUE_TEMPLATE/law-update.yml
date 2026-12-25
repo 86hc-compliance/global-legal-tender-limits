@@ -1,0 +1,69 @@
+name: Statutory Law Update / Correction
+description: Submit a primary-source legal tender update, new rule, or AML cash limit correction.
+title: "[LAW UPDATE] "
+labels: ["legal-update", "verification-needed"]
+body:
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction Code (ISO 3166-1/2 or Union Code)
+      placeholder: e.g. DE, GB-SCT, XU-XCD
+    validations:
+      required: true
+  - type: input
+    id: currency
+    attributes:
+      label: Currency Code (ISO 4217)
+      placeholder: e.g. EUR, GBP, XCD
+    validations:
+      required: true
+  - type: dropdown
+    id: layer
+    attributes:
+      label: Affected Dataset Layer
+      options:
+        - Denomination Legal Tender Rules (data/rules/*.json)
+        - Rule Inheritance (data/rule_inheritance.json)
+        - Retail Cash Acceptance / AML Cap (data/cash_acceptance_policies.json)
+        - Countries / Currencies Master Table
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Evidence Tier (see METHODOLOGY.md)
+      options:
+        - primary_statute_verbatim
+        - monetary_treaty
+        - central_bank_official
+        - secondary_compilation
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Deep Official Statutory / Central Bank Source URL (No Homepages or Wikis)
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: archive_url
+    attributes:
+      label: Optional Permanent Archive Snapshot URL (Wayback / Perma.cc)
+      placeholder: https://web.archive.org/web/...
+    validations:
+      required: false
+  - type: input
+    id: effective_date
+    attributes:
+      label: Effective Date (YYYY-MM-DD)
+      placeholder: e.g. 2024-10-01
+    validations:
+      required: false
+  - type: textarea
+    id: excerpt
+    attributes:
+      label: Statutory Citation & Verbatim Clause Excerpt
+      description: Optional for secondary_compilation or central_bank_official updates; required for primary_statute_verbatim / monetary_treaty (quote verbatim inside "...", “...”, 「...」, or «...»).
+    validations:
+      required: false

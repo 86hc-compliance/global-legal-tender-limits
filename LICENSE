@@ -1,0 +1,8 @@
+# Dual Licensing Notice — `global-legal-tender-limits`
+
+This repository uses two separate, standard open licenses to avoid ambiguity between executable code and curated data/documentation:
+
+- **Code, scripts, tests, examples, and CI configuration** (`scripts/`, `examples/`, `tests/`, `.github/`): licensed under the **MIT License** — see [`LICENSE-CODE`](LICENSE-CODE).
+- **Dataset content, compiled artifacts, schemas, metadata, and documentation** (`data/`, `dist/`, `schema/`, `datapackage.json`, `*.md`, `CITATION.cff`, `.zenodo.json`): licensed under the **Creative Commons Attribution 4.0 International License (CC-BY-4.0)** — see [`LICENSE-DATA`](LICENSE-DATA) and https://creativecommons.org/licenses/by/4.0/legalcode.txt.
+
+By contributing to this repository, you agree that your contributions are licensed under the corresponding license above (MIT for code; CC-BY-4.0 for data and documentation).
