@@ -10,10 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python 3.12
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -39,6 +39,9 @@ jobs:
       - name: Re-verify rebuilt SHA-256 artifact checksums
         working-directory: dist
         run: sha256sum -c SHA256SUMS.txt
+
+      - name: Stage self-contained Hugging Face and Kaggle release bundles
+        run: python scripts/package_release.py
 
       - name: Run statutory scenario and provenance unit tests
         run: python -m unittest discover -s tests -v

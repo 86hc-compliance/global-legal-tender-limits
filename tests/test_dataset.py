@@ -958,6 +958,14 @@ class TestStatutoryScenarios(unittest.TestCase):
         svg_path = ROOT / "assets" / "global-overview.svg"
         self.assertTrue(svg_path.exists())
         self.assertNotIn("border-left", svg_path.read_text(encoding="utf-8").lower())
+        pkg_proc = subprocess.run(
+            [sys.executable, str(ROOT / "scripts" / "package_release.py")],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        self.assertEqual(pkg_proc.returncode, 0, msg=pkg_proc.stdout + pkg_proc.stderr)
         for bundle_name in ("huggingface", "kaggle"):
             bdir = ROOT / "build" / bundle_name
             bdp = json.loads((bdir / "datapackage.json").read_text(encoding="utf-8"))
