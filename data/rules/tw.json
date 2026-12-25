@@ -104,7 +104,7 @@
     "currency_code": "TWD",
     "instrument_type": "coin",
     "denomination": 0.5,
-    "denomination_label": "5角",
+    "denomination_label": "5 jiao",
     "limit_type": "unlimited",
     "limit_scope": "none",
     "limit_group": null,

@@ -68,7 +68,7 @@ policies = load_dataset("86hc/global-legal-tender-limits", "cash_acceptance_poli
 
 ## Provenance & Transparency
 
-Every rule carries an auditable `verification_tier` (`primary_statute_verbatim`: `1,856`, `monetary_treaty`: `79`, `central_bank_official`: `0`, `secondary_compilation`: `26`) and explicit `circulation_status`, validated automatically with `0` unverified numeric caps (`156/158` Gold Tier files, `1,961/1,961` deep URLs, `1,961/1,961` effective dates, `100%` deep URLs in `cash_acceptance_policies`, `1,399/1,961` verified Wayback HTTP 200 snapshots, `35/46` policies archived, `peer_reviewed = 0/1,961`). Full taxonomy, conflict-of-interest statement, and peer-review SLA are documented in `METHODOLOGY.md`.
+Every rule carries an auditable `verification_tier` (`primary_statute_verbatim`: `1,856`, `monetary_treaty`: `79`, `central_bank_official`: `0`, `secondary_compilation`: `26`) and explicit `circulation_status`, validated automatically with `0` unverified numeric caps (`156/158` primary-statute/treaty files, `1,961/1,961` deep URLs, `1,961/1,961` effective dates, `100%` deep URLs in `cash_acceptance_policies`, `1,399/1,961` verified Wayback HTTP 200 snapshots, `35/46` policies archived, `peer_reviewed = 0/1,961`). Full taxonomy, conflict-of-interest statement, and peer-review SLA are documented in `METHODOLOGY.md`.
 
 ## Files
 
@@ -81,6 +81,6 @@ Every rule carries an auditable `verification_tier` (`primary_statute_verbatim`:
 - `dist/SHA256SUMS.txt` — SHA-256 integrity manifest
 - `datapackage.json` — Trimmed, self-contained Frictionless manifest referencing bundled `dist/*` files
 
-## License & Citation
+## Licence & Citation
 
 Dual-licensed: **CC-BY-4.0** for data, schemas, compiled artifacts, and docs (`LICENSE-DATA`); **MIT** for scripts, examples, tests, and CI (`LICENSE-CODE`). Published independently by **86HC Research (HC BUSINESS LIMITED)** (Hong Kong SAR, China; Wikidata: `Q141959265`). See `CITATION.cff` for full citation metadata.

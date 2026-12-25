@@ -13102,7 +13102,7 @@
       "currency_code": "CNY",
       "instrument_type": "banknote",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13123,7 +13123,7 @@
       "currency_code": "CNY",
       "instrument_type": "banknote",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13270,7 +13270,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 0.01,
-      "denomination_label": "1分",
+      "denomination_label": "1 fen",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13291,7 +13291,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 0.02,
-      "denomination_label": "2分",
+      "denomination_label": "2 fen",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13312,7 +13312,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 0.05,
-      "denomination_label": "5分",
+      "denomination_label": "5 fen",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13333,7 +13333,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13354,7 +13354,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13396,7 +13396,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 5,
-      "denomination_label": "¥5纪念币",
+      "denomination_label": "¥5 (commemorative)",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -13417,7 +13417,7 @@
       "currency_code": "CNY",
       "instrument_type": "coin",
       "denomination": 10,
-      "denomination_label": "¥10纪念币",
+      "denomination_label": "¥10 (commemorative)",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -24884,7 +24884,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -24905,7 +24905,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -24926,7 +24926,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -24947,7 +24947,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -24968,7 +24968,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -24989,7 +24989,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25010,7 +25010,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25031,7 +25031,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25052,7 +25052,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25073,7 +25073,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25094,7 +25094,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25115,7 +25115,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25136,7 +25136,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KP",
@@ -25157,7 +25157,7 @@
       "last_verified": "2026-12-25",
       "circulation_status": "circulating",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws)."
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws)."
     },
     {
       "jurisdiction_code": "KR",
@@ -41113,7 +41113,7 @@
       "currency_code": "TWD",
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "limit_type": "unlimited",
       "limit_scope": "none",
       "limit_group": null,
@@ -60252,7 +60252,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "banknote",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60291,7 +60291,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "banknote",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60564,7 +60564,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.01,
-      "denomination_label": "1分",
+      "denomination_label": "1 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60603,7 +60603,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.02,
-      "denomination_label": "2分",
+      "denomination_label": "2 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60642,7 +60642,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.05,
-      "denomination_label": "5分",
+      "denomination_label": "5 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60681,7 +60681,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60720,7 +60720,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60798,7 +60798,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 5.0,
-      "denomination_label": "¥5纪念币",
+      "denomination_label": "¥5 (commemorative)",
       "circulation_status": "commemorative_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -60837,7 +60837,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 10.0,
-      "denomination_label": "¥10纪念币",
+      "denomination_label": "¥10 (commemorative)",
       "circulation_status": "commemorative_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -82846,7 +82846,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -82885,7 +82885,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -82924,7 +82924,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -82963,7 +82963,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83002,7 +83002,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83041,7 +83041,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83080,7 +83080,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83119,7 +83119,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83158,7 +83158,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83197,7 +83197,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83236,7 +83236,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83275,7 +83275,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83314,7 +83314,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -83353,7 +83353,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -113955,7 +113955,7 @@
       "tender_status": "legal_tender",
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -143855,7 +143855,7 @@
       "inheritance_source_url": null,
       "instrument_type": "banknote",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -143888,7 +143888,7 @@
       "inheritance_source_url": null,
       "instrument_type": "banknote",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144119,7 +144119,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.01,
-      "denomination_label": "1分",
+      "denomination_label": "1 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144152,7 +144152,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.02,
-      "denomination_label": "2分",
+      "denomination_label": "2 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144185,7 +144185,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.05,
-      "denomination_label": "5分",
+      "denomination_label": "5 fen",
       "circulation_status": "withdrawn_still_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144218,7 +144218,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.1,
-      "denomination_label": "1角",
+      "denomination_label": "1 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144251,7 +144251,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144317,7 +144317,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 5.0,
-      "denomination_label": "¥5纪念币",
+      "denomination_label": "¥5 (commemorative)",
       "circulation_status": "commemorative_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -144350,7 +144350,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 10.0,
-      "denomination_label": "¥10纪念币",
+      "denomination_label": "¥10 (commemorative)",
       "circulation_status": "commemorative_legal_tender",
       "limit_type": "unlimited",
       "limit_scope": "none",
@@ -177396,7 +177396,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177429,7 +177429,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177462,7 +177462,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177495,7 +177495,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177528,7 +177528,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177561,7 +177561,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177594,7 +177594,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177627,7 +177627,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177660,7 +177660,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177693,7 +177693,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177726,7 +177726,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177759,7 +177759,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177792,7 +177792,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -177825,7 +177825,7 @@
       "legal_excerpt": "Official state-issued won notes and coins are mandatory domestic legal tender without published coin-count cap.",
       "source_url": "https://www.38north.org/2017/02/aabrahamian020317/",
       "last_verified": "2026-12-25",
-      "notes": "Central Bank Law of the DPRK (조선민주주의인민공화국 중앙은행법, adopted 29 Sep 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (조선민주주의인민공화국 화폐류통법, adopted 26 Nov 1998, Arts. 2 & 7), and 30 Nov 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade/foreign-investment laws).",
+      "notes": "Central Bank Law of the DPRK (adopted 29 September 2004, SPA Presidium Decree No. 686, Arts. 2 & 25), Currency Circulation Law of the DPRK (adopted 26 November 1998, Arts. 2 & 7), and 30 November 2009 currency redenomination (no statutory coin-count ceiling identified). Honestly retained at secondary_compilation as no accessible sovereign .kp legislative portal publishes these primary statutory texts (official korean-books.com.kp hosts only trade and foreign-investment laws).",
       "archive_url": "https://web.archive.org/web/20260917181054/https://www.38north.org/2017/02/aabrahamian020317/",
       "reviewed_by": null,
       "review_date": null
@@ -224837,7 +224837,7 @@
       "inheritance_source_url": null,
       "instrument_type": "coin",
       "denomination": 0.5,
-      "denomination_label": "5角",
+      "denomination_label": "5 jiao",
       "circulation_status": "circulating",
       "limit_type": "unlimited",
       "limit_scope": "none",

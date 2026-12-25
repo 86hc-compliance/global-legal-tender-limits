@@ -4,7 +4,7 @@
 - **Publisher / Compiling Institution**: HC BUSINESS LIMITED (86HC Research), Hong Kong SAR, China (CR No. `2442486`, BRN `66820292`, TCSP Licence No. `TC006431`, Wikidata [`Q141959265`](https://www.wikidata.org/wiki/Q141959265))
 - **Licence**: CC-BY-4.0 (data, schemas, compiled artifacts, documentation) · MIT (scripts, examples, tests, CI workflows)
 - **Source Repository**: https://github.com/86hc-compliance/global-legal-tender-limits
-- **Zenodo Concept DOI**: `[ZENODO_CONCEPT_DOI]` *(to be populated upon v1.0.0 release archival)*
+- **Zenodo Archival Record**: Linked automatically via GitHub Release `v1.0.0` (DOI minted upon release publication)
 - **Personal Data Status**: Zero Personal Data (100% public statutory law and official gazettes; compliant with Hong Kong Personal Data (Privacy) Ordinance, Cap. 486)
 
 ---
@@ -30,8 +30,8 @@ Every statutory rule carries an explicit `verification_tier` and `circulation_st
 - **Central Bank Official (`central_bank_official`)**: `0` rules (`0.00%`, `0` jurisdictions).
 - **Secondary Compilation (`secondary_compilation`)**: `26` rules (`1.33%`, `2` jurisdictions: `ER` `12` rules, `KP` `14` rules) — honestly retained where no accessible sovereign legislative portal publishes the operative primary text; **zero numeric caps or demonetizations** permitted.
 
-Key summary provenance metrics (`v1.0.0` Batch 7):
-- Primary-source/treaty files (Gold Tier): **`156 / 158` (`98.7%`)**
+Key summary provenance metrics (`v1.0.0`):
+- Primary-source/treaty files: **`156 / 158` (`98.7%`)**
 - Deep official URLs: **`1,961 / 1,961` (`100.0%`)** rules · **`46 / 46` (`100.0%`)** policies
 - Verified `effective_date`: **`1,961 / 1,961` (`100.0%`)**
 - Confirmed Wayback Machine HTTP 200 snapshots: **`1,399 / 1,961` (`71.34%`, `115` files)** · **`35 / 46` (`76.09%`)** policies
@@ -45,7 +45,7 @@ Automated hard gates (`scripts/validate.py`):
 - **Gate D**: Statute-date anachronism guard ensuring `effective_date` never precedes the earliest enactment year cited in `legal_basis`.
 - **Gate E**: `circulation_status` semantic consistency.
 - **Gate F**: 100% deep official URLs across `cash_acceptance_policies.json`.
-- **Gate G**: Anti-contradiction guard barring legacy lower-tier labels inside Gold Tier `notes`.
+- **Gate G**: Anti-contradiction guard barring legacy lower-tier labels inside primary-statute/treaty `notes`.
 
 ---
 

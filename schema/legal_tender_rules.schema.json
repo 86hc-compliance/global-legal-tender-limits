@@ -51,7 +51,7 @@
       "denomination_label": {
         "type": "string",
         "minLength": 1,
-        "description": "Common display label (e.g. '50p', '£5', '1角')."
+        "description": "Common display label (e.g. '50p', '£5', '1 jiao')."
       },
       "circulation_status": {
         "type": "string",

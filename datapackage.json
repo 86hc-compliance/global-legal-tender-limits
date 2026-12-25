@@ -260,8 +260,8 @@
         ]
       },
       "rowCount": 1961,
-      "bytes": 1611946,
-      "hash": "sha256:9e40975b8c6f5408fb52ce6277ff036e3cc9052a10ffe3d5f101f5b46a7b230d"
+      "bytes": 1610825,
+      "hash": "sha256:b7f053f9e439f9fb8a433696c94d4900132817d857bbd0271ec5dbe0fadca8b2"
     },
     {
       "name": "legal_tender_effective_csv",
@@ -400,8 +400,8 @@
         ]
       },
       "rowCount": 3435,
-      "bytes": 2838668,
-      "hash": "sha256:14b04492a7080c3fbe5ee20a52e31908af871f85a6698facd2e4cb639c64d834"
+      "bytes": 2837547,
+      "hash": "sha256:b5529c267ab95303d55b257effa4a365136c7145a69219bbcd261ea951fad2dc"
     },
     {
       "name": "cash_acceptance_policies_csv",
@@ -514,8 +514,8 @@
       "path": "dist/legal_tender.sqlite",
       "format": "sqlite",
       "mediatype": "application/vnd.sqlite3",
-      "bytes": 1966080,
-      "hash": "sha256:076256b457690dfb2f7e647c3c267c6b52e9fa400472cb23177377653a14c2ff"
+      "bytes": 1961984,
+      "hash": "sha256:54fc7e6b8da3b9405bdbfb814d00ceeeb06d8f8eb9b157296840ac321f9bd13b"
     },
     {
       "name": "coverage_matrix",
@@ -535,8 +535,8 @@
       "path": "dist/legal_tender_full.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 12015226,
-      "hash": "sha256:c29f4d8365cc65c0cd458f12240563ee776710dfec9942e01eba085bd7472647"
+      "bytes": 12011863,
+      "hash": "sha256:7ad0f7361d9b4f9e4e361788376e8a5165668e8f320f6b09a141d99a518fe195"
     },
     {
       "name": "sha256sums",
@@ -546,7 +546,7 @@
       "format": "text",
       "mediatype": "text/plain",
       "bytes": 538,
-      "hash": "sha256:411b26f57747ed6e456fa1bd3570fe2e44e086079b84aaa17a7a0721b99dd2c2"
+      "hash": "sha256:17d5e58c47cc21f44955943d64e480169dd2d80d4d1df14c07bd5543d16440b4"
     },
     {
       "name": "rules_ae",
@@ -881,8 +881,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/legal_tender_rules.schema.json",
       "rowCount": 16,
-      "bytes": 21172,
-      "hash": "sha256:a1cf93dc49f72a436fdbded66b550f4d217251ca58677dd299f85b58c4c1fe51"
+      "bytes": 20859,
+      "hash": "sha256:2c479609e36976151412c13605bc224dbb9f76d63247e3b58831b82212399c8f"
     },
     {
       "name": "rules_co",
@@ -1409,8 +1409,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/legal_tender_rules.schema.json",
       "rowCount": 14,
-      "bytes": 21150,
-      "hash": "sha256:d5f20aa2fee77a73ca6a4a5301272cad1d2be2c834c5cc5cf5f47c452c6fa6e3"
+      "bytes": 19706,
+      "hash": "sha256:417dacbeb1428b1a988651f8f80bb5923690d329fa9df19995984d169e6a1925"
     },
     {
       "name": "rules_kr",
@@ -2213,8 +2213,8 @@
       "mediatype": "application/json",
       "jsonSchema": "schema/legal_tender_rules.schema.json",
       "rowCount": 11,
-      "bytes": 10962,
-      "hash": "sha256:73b3504a7fbcae5c6e7bea3e1fd19dfe7ac05a2f4cca7e9a139d801efb7ca0d2"
+      "bytes": 10742,
+      "hash": "sha256:9396b9a6d2d207ff21150ebd97fdde68ddb8a710b6ba10ad53c6415fac958b89"
     },
     {
       "name": "rules_tz",
