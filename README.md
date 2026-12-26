@@ -150,6 +150,22 @@ python examples/check_payment.py --jurisdiction GB-ENG --currency GBP --coin 5:1
 
 ---
 
+### Install as Agent Skill (ClawHub & skills.sh)
+
+Use the 100% offline statutory legal tender & cash/AML limit checker (`scripts/check_legal_tender.py`, pure Python 3 stdlib, zero network calls) directly inside compatible agent runtimes:
+
+```bash
+# Install via skills.sh (GitHub source)
+npx skills add 86hc-compliance/global-legal-tender-limits
+
+# Install via ClawHub
+clawhub install global-legal-tender-limits
+```
+
+- **ClawHub Listing**: [https://clawhub.ai/86hc/skills/global-legal-tender-limits](https://clawhub.ai/86hc/skills/global-legal-tender-limits)
+
+---
+
 ## Citation, Independence & Licensing
 
 Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong SAR, China · Wikidata: [`Q141959265`](https://www.wikidata.org/wiki/Q141959265)) with **zero** card-network, mint-lobby, or central-bank sponsorship and zero advertising or commercial calls-to-action in this repository. Legal entity disclosures and conflict-of-interest statement appear in [METHODOLOGY.md](METHODOLOGY.md).

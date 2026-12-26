@@ -1,7 +1,7 @@
 ---
 name: global-legal-tender-limits
 description: Offline statutory legal tender acceptance limits and retail cash/AML ceiling checker covering 259 ISO 3166 jurisdictions, 155 ISO 4217 currencies, and 46 G20/major economies (CC BY 4.0). Uses exact Decimal arithmetic via stdlib Python with zero network calls. Triggers: legal tender, cash limit, coin cap, AML cash ceiling, payment validation, POS compliance, EU 50-coin cap, ISO 4217.
-version: 1.0.0
+version: 1.0.1
 license: MIT
 homepage: https://www.86hc.com/en/open-data
 ---
