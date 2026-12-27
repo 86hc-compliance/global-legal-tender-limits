@@ -150,19 +150,21 @@ python examples/check_payment.py --jurisdiction GB-ENG --currency GBP --coin 5:1
 
 ---
 
-### Install as Agent Skill (ClawHub & skills.sh)
+### Install as Agent Skills (ClawHub & skills.sh · EN / SC / TC)
 
-Use the 100% offline statutory legal tender & cash/AML limit checker (`scripts/check_legal_tender.py`, pure Python 3 stdlib, zero network calls) directly inside compatible agent runtimes:
+Use the 100% offline statutory legal tender & cash/AML limit checker (`scripts/check_legal_tender.py`, pure Python 3 stdlib, zero network calls) directly inside compatible agent runtimes — available in **English**, **Simplified Chinese**, and **Hong Kong Traditional Chinese**:
 
 ```bash
-# Install via skills.sh (GitHub source)
+# Install all 3 trilingual skills via skills.sh (GitHub source)
 npx skills add 86hc-compliance/global-legal-tender-limits
 
-# Install via ClawHub
-clawhub install global-legal-tender-limits
+# Install via ClawHub by language
+clawhub install global-legal-tender-limits     # English
+clawhub install global-legal-tender-limits-zh  # 简体中文
+clawhub install global-legal-tender-limits-tc  # 繁體中文（香港）
 ```
 
-- **ClawHub Listing**: [https://clawhub.ai/86hc/skills/global-legal-tender-limits](https://clawhub.ai/86hc/skills/global-legal-tender-limits)
+- **ClawHub Listings**: [`global-legal-tender-limits`](https://clawhub.ai/86hc/skills/global-legal-tender-limits) · [`global-legal-tender-limits-zh`](https://clawhub.ai/86hc/skills/global-legal-tender-limits-zh) · [`global-legal-tender-limits-tc`](https://clawhub.ai/86hc/skills/global-legal-tender-limits-tc)
 
 ---
 

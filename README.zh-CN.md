@@ -149,6 +149,24 @@ python examples/check_payment.py --jurisdiction GB-ENG --currency GBP --coin 5:1
 
 ---
 
+### 安装为 Agent Skills（ClawHub 与 skills.sh · 三语版本）
+
+可在兼容 `SKILL.md` 的智能体环境中直接安装 100% 离线、零联网的法定货币与反洗钱现金限额校验器（纯 Python 3 标准库 `scripts/check_legal_tender.py`），提供**英文、简体中文、香港繁体中文**三语版本：
+
+```bash
+# 通过 skills.sh 从 GitHub 一键安装全部 3 个三语技能
+npx skills add 86hc-compliance/global-legal-tender-limits
+
+# 通过 ClawHub 按语种安装
+clawhub install global-legal-tender-limits     # English
+clawhub install global-legal-tender-limits-zh  # 简体中文
+clawhub install global-legal-tender-limits-tc  # 繁體中文（香港）
+```
+
+- **ClawHub 列表**：[`global-legal-tender-limits`](https://clawhub.ai/86hc/skills/global-legal-tender-limits) · [`global-legal-tender-limits-zh`](https://clawhub.ai/86hc/skills/global-legal-tender-limits-zh) · [`global-legal-tender-limits-tc`](https://clawhub.ai/86hc/skills/global-legal-tender-limits-tc)
+
+---
+
 ## 引用、中立性声明与双许可
 
 由 **恒诚商务有限公司（HC BUSINESS LIMITED，中国香港 · 86HC Research）**（维基数据：[`Q141959265`](https://www.wikidata.org/wiki/Q141959265)）独立出资维护，未接受卡组织、造币游说团体或任何单一央行资助，仓库内保持零广告、零商业导流。法定机构披露与利益冲突声明详见 [METHODOLOGY.md](METHODOLOGY.md)。
