@@ -51,7 +51,7 @@ print(policies[policies["retail_cash_mandatory_cap_amount"].notna()][
 3. **UK Four-Nation Banknote Divergence (`GB-ENG` vs. `GB-SCT` / `GB-NIR`)**: Bank of England notes are unlimited legal tender in England & Wales only; **Scottish and Northern Ireland banknotes** carry statutory backing but are **not legal tender** anywhere in the UK, even within Scotland and Northern Ireland.
 4. **India's `₹1` Banknote Trap (`IN`)**: Under Section 2(a) of the *Coinage Act, 2011*, the Government of India `₹1` note is legally classified as a **coin** and shares the **`₹1,000`** combined cap with `₹1+` coins under Section 6(1)(a).
 5. **Per-Denomination vs. Combined Coin Caps (`JP` vs. `EU`)**: Japan caps coins at **20 pieces of each denomination** (`¥1`–`¥500`), whereas the Eurozone caps a single payment at **50 coins combined** across all euro coin denominations.
-6. **EU AMLR `€10,000` Countdown (`2027-07-10`)**: EU Regulation `(EU) 2024/1624` Art. 80 is **enacted but pending** (`policy_status = "enacted_pending"`), distinct from active lower national caps such as France (`≤ €1,000`), Greece (`≤ €500`), Spain (`≤ €1,000`), and the Netherlands (`< €3,000`, eff. `2026-01-01`).
+6. **EU AMLR `€10,000` Countdown (`2027-07-10`)**: EU Regulation `(EU) 2024/1624` Art. 80 is **enacted but pending** (`policy_status = "enacted_pending"`), distinct from active lower national caps such as France (`≤ €1,000`), Greece (`< €500`), Spain (`< €1,000`), and the Netherlands (`< €3,000`, eff. `2026-01-01`).
 
 ---
 
