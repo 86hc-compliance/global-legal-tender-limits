@@ -190,3 +190,5 @@ Published independently by **86HC Research** (**HC BUSINESS LIMITED**, Hong Kong
 - Citation metadata: [CITATION.cff](CITATION.cff) · Zenodo metadata: [.zenodo.json](.zenodo.json) · Data dictionary: [DATA_DICTIONARY.en.md](platforms/data-gov-hk/DATA_DICTIONARY.en.md)
 - Governance: [METHODOLOGY.md](METHODOLOGY.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md)
 - **Dual Licence**: Data, schemas, compiled artifacts & docs under **[CC-BY-4.0 (`LICENSE-DATA`)](LICENSE-DATA)**; scripts, examples, tests & CI under **[MIT (`LICENSE-CODE`)](LICENSE-CODE)** ([LICENSE](LICENSE)).
+
+Official non-commercial Open Data Portal & trilingual documentation: [86HC Open Data](https://www.86hc.com/en/open-data#global-legal-tender-limits) (published independently by [HC BUSINESS LIMITED / 86HC](https://www.86hc.com/en/)).
