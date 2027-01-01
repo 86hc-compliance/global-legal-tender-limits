@@ -161,6 +161,8 @@ def probe_url(url: str, timeout: float = 10.0, retries: int = 1) -> dict[str, An
             final_url = getattr(e, "url", url)
             if code in (307, 308, 403, 429, 503):
                 cat = "WAF_OR_RATE_LIMIT"
+            elif 500 <= code < 600:
+                cat = "SERVER_5XX_TRANSIENT"
             else:
                 cat = "HTTP_HARD_ERROR"
             last_result = {
@@ -245,6 +247,7 @@ def main() -> int:
     buckets: dict[str, list[dict[str, Any]]] = {
         "OK": [],
         "WAF_OR_RATE_LIMIT": [],
+        "SERVER_5XX_TRANSIENT": [],
         "HTTP_HARD_ERROR": [],
         "DNS_NXDOMAIN": [],
         "TLS_ERROR": [],
@@ -275,7 +278,7 @@ def main() -> int:
         c = tier_breakdown[t]
         print(f"  {t:<28}: " + ", ".join(f"{k}={c[k]}" for k in sorted(c)))
 
-    for cat in ("FORBIDDEN_PLACEHOLDER", "HTTP_HARD_ERROR", "DNS_NXDOMAIN", "TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT"):
+    for cat in ("FORBIDDEN_PLACEHOLDER", "HTTP_HARD_ERROR", "DNS_NXDOMAIN", "SERVER_5XX_TRANSIENT", "TLS_ERROR", "TIMEOUT_OR_CONN", "WAF_OR_RATE_LIMIT"):
         items = buckets[cat]
         if not items:
             continue
